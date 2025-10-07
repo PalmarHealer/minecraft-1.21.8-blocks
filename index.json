@@ -1,0 +1,4702 @@
+[
+  {
+    "item": "minecraft:acacia_button",
+    "30px": "30px/Acacia_Button.png",
+    "60px": "60px/Acacia_Button.png"
+  },
+  {
+    "item": "minecraft:acacia_door",
+    "30px": "30px/Acacia_Door.png",
+    "60px": "60px/Acacia_Door.png"
+  },
+  {
+    "item": "minecraft:acacia_fence",
+    "30px": "30px/Acacia_Fence.png",
+    "60px": "60px/Acacia_Fence.png"
+  },
+  {
+    "item": "minecraft:acacia_fence_gate",
+    "30px": "30px/Acacia_Fence_Gate.png",
+    "60px": "60px/Acacia_Fence_Gate.png"
+  },
+  {
+    "item": "minecraft:acacia_hanging_sign",
+    "30px": "30px/Acacia_Hanging_Sign.png",
+    "60px": "60px/Acacia_Hanging_Sign.png"
+  },
+  {
+    "item": "minecraft:acacia_leaves",
+    "30px": "30px/Acacia_Leaves.png",
+    "60px": "60px/Acacia_Leaves.png"
+  },
+  {
+    "item": "minecraft:acacia_log",
+    "30px": "30px/Acacia_Log.png",
+    "60px": "60px/Acacia_Log.png"
+  },
+  {
+    "item": "minecraft:acacia_planks",
+    "30px": "30px/Acacia_Planks.png",
+    "60px": "60px/Acacia_Planks.png"
+  },
+  {
+    "item": "minecraft:acacia_pressure_plate",
+    "30px": "30px/Acacia_Pressure_Plate.png",
+    "60px": "60px/Acacia_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:acacia_sapling",
+    "30px": "30px/Acacia_Sapling.png",
+    "60px": "60px/Acacia_Sapling.png"
+  },
+  {
+    "item": "minecraft:acacia_sign",
+    "30px": "30px/Acacia_Sign.png",
+    "60px": "60px/Acacia_Sign.png"
+  },
+  {
+    "item": "minecraft:acacia_slab",
+    "30px": "30px/Acacia_Slab.png",
+    "60px": "60px/Acacia_Slab.png"
+  },
+  {
+    "item": "minecraft:acacia_stairs",
+    "30px": "30px/Acacia_Stairs.png",
+    "60px": "60px/Acacia_Stairs.png"
+  },
+  {
+    "item": "minecraft:acacia_trapdoor",
+    "30px": "30px/Acacia_Trapdoor.png",
+    "60px": "60px/Acacia_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:acacia_wood",
+    "30px": "30px/Acacia_Wood.png",
+    "60px": "60px/Acacia_Wood.png"
+  },
+  {
+    "item": "minecraft:activator_rail",
+    "30px": "30px/Activator_Rail.png",
+    "60px": "60px/Activator_Rail.png"
+  },
+  {
+    "item": "minecraft:allium",
+    "30px": "30px/Allium.png",
+    "60px": "60px/Allium.png"
+  },
+  {
+    "item": "minecraft:amethyst_cluster",
+    "30px": "30px/Amethyst_Cluster.png",
+    "60px": "60px/Amethyst_Cluster.png"
+  },
+  {
+    "item": "minecraft:ancient_debris",
+    "30px": "30px/Ancient_Debris.png",
+    "60px": "60px/Ancient_Debris.png"
+  },
+  {
+    "item": "minecraft:andesite",
+    "30px": "30px/Andesite.png",
+    "60px": "60px/Andesite.png"
+  },
+  {
+    "item": "minecraft:andesite_slab",
+    "30px": "30px/Andesite_Slab.png",
+    "60px": "60px/Andesite_Slab.png"
+  },
+  {
+    "item": "minecraft:andesite_stairs",
+    "30px": "30px/Andesite_Stairs.png",
+    "60px": "60px/Andesite_Stairs.png"
+  },
+  {
+    "item": "minecraft:andesite_wall",
+    "30px": "30px/Andesite_Wall.png",
+    "60px": "60px/Andesite_Wall.png"
+  },
+  {
+    "item": "minecraft:anvil",
+    "30px": "30px/Anvil.png",
+    "60px": "60px/Anvil.png"
+  },
+  {
+    "item": "minecraft:attached_melon_stem",
+    "30px": "30px/Attached_Melon_Stem.png",
+    "60px": "60px/Attached_Melon_Stem.png"
+  },
+  {
+    "item": "minecraft:attached_pumpkin_stem",
+    "30px": "30px/Attached_Pumpkin_Stem.png",
+    "60px": "60px/Attached_Pumpkin_Stem.png"
+  },
+  {
+    "item": "minecraft:azalea",
+    "30px": "30px/Azalea.png",
+    "60px": "60px/Azalea.png"
+  },
+  {
+    "item": "minecraft:azalea_leaves",
+    "30px": "30px/Azalea_Leaves.png",
+    "60px": "60px/Azalea_Leaves.png"
+  },
+  {
+    "item": "minecraft:azure_bluet",
+    "30px": "30px/Azure_Bluet.png",
+    "60px": "60px/Azure_Bluet.png"
+  },
+  {
+    "item": "minecraft:bamboo_button",
+    "30px": "30px/Bamboo_Button.png",
+    "60px": "60px/Bamboo_Button.png"
+  },
+  {
+    "item": "minecraft:bamboo_door",
+    "30px": "30px/Bamboo_Door.png",
+    "60px": "60px/Bamboo_Door.png"
+  },
+  {
+    "item": "minecraft:bamboo_fence",
+    "30px": "30px/Bamboo_Fence.png",
+    "60px": "60px/Bamboo_Fence.png"
+  },
+  {
+    "item": "minecraft:bamboo_fence_gate",
+    "30px": "30px/Bamboo_Fence_Gate.png",
+    "60px": "60px/Bamboo_Fence_Gate.png"
+  },
+  {
+    "item": "minecraft:bamboo_hanging_sign",
+    "30px": "30px/Bamboo_Hanging_Sign.png",
+    "60px": "60px/Bamboo_Hanging_Sign.png"
+  },
+  {
+    "item": "minecraft:bamboo_mosaic",
+    "30px": "30px/Bamboo_Mosaic.png",
+    "60px": "60px/Bamboo_Mosaic.png"
+  },
+  {
+    "item": "minecraft:bamboo_mosaic_slab",
+    "30px": "30px/Bamboo_Mosaic_Slab.png",
+    "60px": "60px/Bamboo_Mosaic_Slab.png"
+  },
+  {
+    "item": "minecraft:bamboo_mosaic_stairs",
+    "30px": "30px/Bamboo_Mosaic_Stairs.png",
+    "60px": "60px/Bamboo_Mosaic_Stairs.png"
+  },
+  {
+    "item": "minecraft:bamboo_planks",
+    "30px": "30px/Bamboo_Planks.png",
+    "60px": "60px/Bamboo_Planks.png"
+  },
+  {
+    "item": "minecraft:bamboo_pressure_plate",
+    "30px": "30px/Bamboo_Pressure_Plate.png",
+    "60px": "60px/Bamboo_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:bamboo_sapling",
+    "30px": "30px/Bamboo_Shoot.png",
+    "60px": "60px/Bamboo_Shoot.png"
+  },
+  {
+    "item": "minecraft:bamboo_sign",
+    "30px": "30px/Bamboo_Sign.png",
+    "60px": "60px/Bamboo_Sign.png"
+  },
+  {
+    "item": "minecraft:bamboo_slab",
+    "30px": "30px/Bamboo_Slab.png",
+    "60px": "60px/Bamboo_Slab.png"
+  },
+  {
+    "item": "minecraft:bamboo_stairs",
+    "30px": "30px/Bamboo_Stairs.png",
+    "60px": "60px/Bamboo_Stairs.png"
+  },
+  {
+    "item": "minecraft:bamboo_trapdoor",
+    "30px": "30px/Bamboo_Trapdoor.png",
+    "60px": "60px/Bamboo_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:barrel",
+    "30px": "30px/Barrel.png",
+    "60px": "60px/Barrel.png"
+  },
+  {
+    "item": "minecraft:barrier",
+    "30px": "30px/Barrier.png",
+    "60px": "60px/Barrier.png"
+  },
+  {
+    "item": "minecraft:basalt",
+    "30px": "30px/Basalt.png",
+    "60px": "60px/Basalt.png"
+  },
+  {
+    "item": "minecraft:beacon",
+    "30px": "30px/Beacon.png",
+    "60px": "60px/Beacon.png"
+  },
+  {
+    "item": "minecraft:bedrock",
+    "30px": "30px/Bedrock.png",
+    "60px": "60px/Bedrock.png"
+  },
+  {
+    "item": "minecraft:beehive",
+    "30px": "30px/Beehive.png",
+    "60px": "60px/Beehive.png"
+  },
+  {
+    "item": "minecraft:beetroots",
+    "30px": "30px/Beetroots.png",
+    "60px": "60px/Beetroots.png"
+  },
+  {
+    "item": "minecraft:bee_nest",
+    "30px": "30px/Bee_Nest.png",
+    "60px": "60px/Bee_Nest.png"
+  },
+  {
+    "item": "minecraft:bell",
+    "30px": "30px/Bell.png",
+    "60px": "60px/Bell.png"
+  },
+  {
+    "item": "minecraft:big_dripleaf",
+    "30px": "30px/Big_Dripleaf.png",
+    "60px": "60px/Big_Dripleaf.png"
+  },
+  {
+    "item": "minecraft:big_dripleaf_stem",
+    "30px": "30px/Big_Dripleaf_Stem.png",
+    "60px": "60px/Big_Dripleaf_Stem.png"
+  },
+  {
+    "item": "minecraft:birch_button",
+    "30px": "30px/Birch_Button.png",
+    "60px": "60px/Birch_Button.png"
+  },
+  {
+    "item": "minecraft:birch_door",
+    "30px": "30px/Birch_Door.png",
+    "60px": "60px/Birch_Door.png"
+  },
+  {
+    "item": "minecraft:birch_fence",
+    "30px": "30px/Birch_Fence.png",
+    "60px": "60px/Birch_Fence.png"
+  },
+  {
+    "item": "minecraft:birch_fence_gate",
+    "30px": "30px/Birch_Fence_Gate.png",
+    "60px": "60px/Birch_Fence_Gate.png"
+  },
+  {
+    "item": "minecraft:birch_hanging_sign",
+    "30px": "30px/Birch_Hanging_Sign.png",
+    "60px": "60px/Birch_Hanging_Sign.png"
+  },
+  {
+    "item": "minecraft:birch_leaves",
+    "30px": "30px/Birch_Leaves.png",
+    "60px": "60px/Birch_Leaves.png"
+  },
+  {
+    "item": "minecraft:birch_log",
+    "30px": "30px/Birch_Log.png",
+    "60px": "60px/Birch_Log.png"
+  },
+  {
+    "item": "minecraft:birch_planks",
+    "30px": "30px/Birch_Planks.png",
+    "60px": "60px/Birch_Planks.png"
+  },
+  {
+    "item": "minecraft:birch_pressure_plate",
+    "30px": "30px/Birch_Pressure_Plate.png",
+    "60px": "60px/Birch_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:birch_sapling",
+    "30px": "30px/Birch_Sapling.png",
+    "60px": "60px/Birch_Sapling.png"
+  },
+  {
+    "item": "minecraft:birch_sign",
+    "30px": "30px/Birch_Sign.png",
+    "60px": "60px/Birch_Sign.png"
+  },
+  {
+    "item": "minecraft:birch_slab",
+    "30px": "30px/Birch_Slab.png",
+    "60px": "60px/Birch_Slab.png"
+  },
+  {
+    "item": "minecraft:birch_stairs",
+    "30px": "30px/Birch_Stairs.png",
+    "60px": "60px/Birch_Stairs.png"
+  },
+  {
+    "item": "minecraft:birch_trapdoor",
+    "30px": "30px/Birch_Trapdoor.png",
+    "60px": "60px/Birch_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:birch_wood",
+    "30px": "30px/Birch_Wood.png",
+    "60px": "60px/Birch_Wood.png"
+  },
+  {
+    "item": "minecraft:blackstone",
+    "30px": "30px/Blackstone.png",
+    "60px": "60px/Blackstone.png"
+  },
+  {
+    "item": "minecraft:blackstone_slab",
+    "30px": "30px/Blackstone_Slab.png",
+    "60px": "60px/Blackstone_Slab.png"
+  },
+  {
+    "item": "minecraft:blackstone_stairs",
+    "30px": "30px/Blackstone_Stairs.png",
+    "60px": "60px/Blackstone_Stairs.png"
+  },
+  {
+    "item": "minecraft:blackstone_wall",
+    "30px": "30px/Blackstone_Wall.png",
+    "60px": "60px/Blackstone_Wall.png"
+  },
+  {
+    "item": "minecraft:black_bed",
+    "30px": "30px/Black_Bed.png",
+    "60px": "60px/Black_Bed.png"
+  },
+  {
+    "item": "minecraft:black_candle",
+    "30px": "30px/Black_Candle.png",
+    "60px": "60px/Black_Candle.png"
+  },
+  {
+    "item": "minecraft:black_carpet",
+    "30px": "30px/Black_Carpet.png",
+    "60px": "60px/Black_Carpet.png"
+  },
+  {
+    "item": "minecraft:black_concrete",
+    "30px": "30px/Black_Concrete.png",
+    "60px": "60px/Black_Concrete.png"
+  },
+  {
+    "item": "minecraft:black_concrete_powder",
+    "30px": "30px/Black_Concrete_Powder.png",
+    "60px": "60px/Black_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:black_glazed_terracotta",
+    "30px": "30px/Black_Glazed_Terracotta.png",
+    "60px": "60px/Black_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:black_shulker_box",
+    "30px": "30px/Black_Shulker_Box.png",
+    "60px": "60px/Black_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:black_stained_glass",
+    "30px": "30px/Black_Stained_Glass.png",
+    "60px": "60px/Black_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:black_stained_glass_pane",
+    "30px": "30px/Black_Stained_Glass_Pane.png",
+    "60px": "60px/Black_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:black_terracotta",
+    "30px": "30px/Black_Terracotta.png",
+    "60px": "60px/Black_Terracotta.png"
+  },
+  {
+    "item": "minecraft:black_wool",
+    "30px": "30px/Black_Wool.png",
+    "60px": "60px/Black_Wool.png"
+  },
+  {
+    "item": "minecraft:blast_furnace",
+    "30px": "30px/Blast_Furnace.png",
+    "60px": "60px/Blast_Furnace.png"
+  },
+  {
+    "item": "minecraft:amethyst_block",
+    "30px": "30px/Block_of_Amethyst.png",
+    "60px": "60px/Block_of_Amethyst.png"
+  },
+  {
+    "item": "minecraft:bamboo_block",
+    "30px": "30px/Block_of_Bamboo.png",
+    "60px": "60px/Block_of_Bamboo.png"
+  },
+  {
+    "item": "minecraft:coal_block",
+    "30px": "30px/Block_of_Coal.png",
+    "60px": "60px/Block_of_Coal.png"
+  },
+  {
+    "item": "minecraft:diamond_block",
+    "30px": "30px/Block_of_Diamond.png",
+    "60px": "60px/Block_of_Diamond.png"
+  },
+  {
+    "item": "minecraft:emerald_block",
+    "30px": "30px/Block_of_Emerald.png",
+    "60px": "60px/Block_of_Emerald.png"
+  },
+  {
+    "item": "minecraft:gold_block",
+    "30px": "30px/Block_of_Gold.png",
+    "60px": "60px/Block_of_Gold.png"
+  },
+  {
+    "item": "minecraft:iron_block",
+    "30px": "30px/Block_of_Iron.png",
+    "60px": "60px/Block_of_Iron.png"
+  },
+  {
+    "item": "minecraft:lapis_block",
+    "30px": "30px/Block_of_Lapis_Lazuli.png",
+    "60px": "60px/Block_of_Lapis_Lazuli.png"
+  },
+  {
+    "item": "minecraft:netherite_block",
+    "30px": "30px/Block_of_Netherite.png",
+    "60px": "60px/Block_of_Netherite.png"
+  },
+  {
+    "item": "minecraft:quartz_block",
+    "30px": "30px/Block_of_Quartz.png",
+    "60px": "60px/Block_of_Quartz.png"
+  },
+  {
+    "item": "minecraft:raw_copper_block",
+    "30px": "30px/Block_of_Raw_Copper.png",
+    "60px": "60px/Block_of_Raw_Copper.png"
+  },
+  {
+    "item": "minecraft:raw_gold_block",
+    "30px": "30px/Block_of_Raw_Gold.png",
+    "60px": "60px/Block_of_Raw_Gold.png"
+  },
+  {
+    "item": "minecraft:raw_iron_block",
+    "30px": "30px/Block_of_Raw_Iron.png",
+    "60px": "60px/Block_of_Raw_Iron.png"
+  },
+  {
+    "item": "minecraft:redstone_block",
+    "30px": "30px/Block_of_Redstone.png",
+    "60px": "60px/Block_of_Redstone.png"
+  },
+  {
+    "item": "minecraft:resin_block",
+    "30px": "30px/Block_of_Resin.png",
+    "60px": "60px/Block_of_Resin.png"
+  },
+  {
+    "item": "minecraft:stripped_bamboo_block",
+    "30px": "30px/Block_of_Stripped_Bamboo.png",
+    "60px": "60px/Block_of_Stripped_Bamboo.png"
+  },
+  {
+    "item": "minecraft:blue_bed",
+    "30px": "30px/Blue_Bed.png",
+    "60px": "60px/Blue_Bed.png"
+  },
+  {
+    "item": "minecraft:blue_candle",
+    "30px": "30px/Blue_Candle.png",
+    "60px": "60px/Blue_Candle.png"
+  },
+  {
+    "item": "minecraft:blue_carpet",
+    "30px": "30px/Blue_Carpet.png",
+    "60px": "60px/Blue_Carpet.png"
+  },
+  {
+    "item": "minecraft:blue_concrete",
+    "30px": "30px/Blue_Concrete.png",
+    "60px": "60px/Blue_Concrete.png"
+  },
+  {
+    "item": "minecraft:blue_concrete_powder",
+    "30px": "30px/Blue_Concrete_Powder.png",
+    "60px": "60px/Blue_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:blue_glazed_terracotta",
+    "30px": "30px/Blue_Glazed_Terracotta.png",
+    "60px": "60px/Blue_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:blue_ice",
+    "30px": "30px/Blue_Ice.png",
+    "60px": "60px/Blue_Ice.png"
+  },
+  {
+    "item": "minecraft:blue_orchid",
+    "30px": "30px/Blue_Orchid.png",
+    "60px": "60px/Blue_Orchid.png"
+  },
+  {
+    "item": "minecraft:blue_shulker_box",
+    "30px": "30px/Blue_Shulker_Box.png",
+    "60px": "60px/Blue_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:blue_stained_glass",
+    "30px": "30px/Blue_Stained_Glass.png",
+    "60px": "60px/Blue_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:blue_terracotta",
+    "30px": "30px/Blue_Terracotta.png",
+    "60px": "60px/Blue_Terracotta.png"
+  },
+  {
+    "item": "minecraft:blue_wool",
+    "30px": "30px/Blue_Wool.png",
+    "60px": "60px/Blue_Wool.png"
+  },
+  {
+    "item": "minecraft:bone_block",
+    "30px": "30px/Bone_Block.png",
+    "60px": "60px/Bone_Block.png"
+  },
+  {
+    "item": "minecraft:bookshelf",
+    "30px": "30px/Bookshelf.png",
+    "60px": "60px/Bookshelf.png"
+  },
+  {
+    "item": "minecraft:brain_coral",
+    "30px": "30px/Brain_Coral.png",
+    "60px": "60px/Brain_Coral.png"
+  },
+  {
+    "item": "minecraft:brain_coral_block",
+    "30px": "30px/Brain_Coral_Block.png",
+    "60px": "60px/Brain_Coral_Block.png"
+  },
+  {
+    "item": "minecraft:brain_coral_fan",
+    "30px": "30px/Brain_Coral_Fan.png",
+    "60px": "60px/Brain_Coral_Fan.png"
+  },
+  {
+    "item": "minecraft:brain_coral_wall_fan",
+    "30px": "30px/Brain_Coral_Wall_Fan.png",
+    "60px": "60px/Brain_Coral_Wall_Fan.png"
+  },
+  {
+    "item": "minecraft:brewing_stand",
+    "30px": "30px/Brewing_Stand.png",
+    "60px": "60px/Brewing_Stand.png"
+  },
+  {
+    "item": "minecraft:bricks",
+    "30px": "30px/Bricks.png",
+    "60px": "60px/Bricks.png"
+  },
+  {
+    "item": "minecraft:brick_slab",
+    "30px": "30px/Brick_Slab.png",
+    "60px": "60px/Brick_Slab.png"
+  },
+  {
+    "item": "minecraft:brick_stairs",
+    "30px": "30px/Brick_Stairs.png",
+    "60px": "60px/Brick_Stairs.png"
+  },
+  {
+    "item": "minecraft:brick_wall",
+    "30px": "30px/Brick_Wall.png",
+    "60px": "60px/Brick_Wall.png"
+  },
+  {
+    "item": "minecraft:brown_bed",
+    "30px": "30px/Brown_Bed.png",
+    "60px": "60px/Brown_Bed.png"
+  },
+  {
+    "item": "minecraft:brown_candle",
+    "30px": "30px/Brown_Candle.png",
+    "60px": "60px/Brown_Candle.png"
+  },
+  {
+    "item": "minecraft:brown_carpet",
+    "30px": "30px/Brown_Carpet.png",
+    "60px": "60px/Brown_Carpet.png"
+  },
+  {
+    "item": "minecraft:brown_concrete",
+    "30px": "30px/Brown_Concrete.png",
+    "60px": "60px/Brown_Concrete.png"
+  },
+  {
+    "item": "minecraft:brown_concrete_powder",
+    "30px": "30px/Brown_Concrete_Powder.png",
+    "60px": "60px/Brown_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:brown_glazed_terracotta",
+    "30px": "30px/Brown_Glazed_Terracotta.png",
+    "60px": "60px/Brown_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:brown_mushroom",
+    "30px": "30px/Brown_Mushroom.png",
+    "60px": "60px/Brown_Mushroom.png"
+  },
+  {
+    "item": "minecraft:brown_mushroom_block",
+    "30px": "30px/Brown_Mushroom_Block.png",
+    "60px": "60px/Brown_Mushroom_Block.png"
+  },
+  {
+    "item": "minecraft:brown_shulker_box",
+    "30px": "30px/Brown_Shulker_Box.png",
+    "60px": "60px/Brown_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:brown_stained_glass",
+    "30px": "30px/Brown_Stained_Glass.png",
+    "60px": "60px/Brown_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:brown_stained_glass_pane",
+    "30px": "30px/Brown_Stained_Glass_Pane.png",
+    "60px": "60px/Brown_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:brown_terracotta",
+    "30px": "30px/Brown_Terracotta.png",
+    "60px": "60px/Brown_Terracotta.png"
+  },
+  {
+    "item": "minecraft:brown_wool",
+    "30px": "30px/Brown_Wool.png",
+    "60px": "60px/Brown_Wool.png"
+  },
+  {
+    "item": "minecraft:bubble_column",
+    "30px": "30px/Bubble_Column.png",
+    "60px": "60px/Bubble_Column.png"
+  },
+  {
+    "item": "minecraft:bubble_coral",
+    "30px": "30px/Bubble_Coral.png",
+    "60px": "60px/Bubble_Coral.png"
+  },
+  {
+    "item": "minecraft:bubble_coral_block",
+    "30px": "30px/Bubble_Coral_Block.png",
+    "60px": "60px/Bubble_Coral_Block.png"
+  },
+  {
+    "item": "minecraft:bubble_coral_fan",
+    "30px": "30px/Bubble_Coral_Fan.png",
+    "60px": "60px/Bubble_Coral_Fan.png"
+  },
+  {
+    "item": "minecraft:bubble_coral_wall_fan",
+    "30px": "30px/Bubble_Coral_Wall_Fan.png",
+    "60px": "60px/Bubble_Coral_Wall_Fan.png"
+  },
+  {
+    "item": "minecraft:budding_amethyst",
+    "30px": "30px/Budding_Amethyst.png",
+    "60px": "60px/Budding_Amethyst.png"
+  },
+  {
+    "item": "minecraft:bush",
+    "30px": "30px/Bush.png",
+    "60px": "60px/Bush.png"
+  },
+  {
+    "item": "minecraft:cactus",
+    "30px": "30px/Cactus.png",
+    "60px": "60px/Cactus.png"
+  },
+  {
+    "item": "minecraft:cactus_flower",
+    "30px": "30px/Cactus_Flower.png",
+    "60px": "60px/Cactus_Flower.png"
+  },
+  {
+    "item": "minecraft:cake",
+    "30px": "30px/Cake.png",
+    "60px": "60px/Cake.png"
+  },
+  {
+    "item": "minecraft:black_candle_cake",
+    "30px": "30px/Cake_with_Black_Candle.png",
+    "60px": "60px/Cake_with_Black_Candle.png"
+  },
+  {
+    "item": "minecraft:blue_candle_cake",
+    "30px": "30px/Cake_with_Blue_Candle.png",
+    "60px": "60px/Cake_with_Blue_Candle.png"
+  },
+  {
+    "item": "minecraft:brown_candle_cake",
+    "30px": "30px/Cake_with_Brown_Candle.png",
+    "60px": "60px/Cake_with_Brown_Candle.png"
+  },
+  {
+    "item": "minecraft:candle_cake",
+    "30px": "30px/Cake_with_Candle.png",
+    "60px": "60px/Cake_with_Candle.png"
+  },
+  {
+    "item": "minecraft:cyan_candle_cake",
+    "30px": "30px/Cake_with_Cyan_Candle.png",
+    "60px": "60px/Cake_with_Cyan_Candle.png"
+  },
+  {
+    "item": "minecraft:gray_candle_cake",
+    "30px": "30px/Cake_with_Gray_Candle.png",
+    "60px": "60px/Cake_with_Gray_Candle.png"
+  },
+  {
+    "item": "minecraft:green_candle_cake",
+    "30px": "30px/Cake_with_Green_Candle.png",
+    "60px": "60px/Cake_with_Green_Candle.png"
+  },
+  {
+    "item": "minecraft:light_blue_candle_cake",
+    "30px": "30px/Cake_with_Light_Blue_Candle.png",
+    "60px": "60px/Cake_with_Light_Blue_Candle.png"
+  },
+  {
+    "item": "minecraft:light_gray_candle_cake",
+    "30px": "30px/Cake_with_Light_Gray_Candle.png",
+    "60px": "60px/Cake_with_Light_Gray_Candle.png"
+  },
+  {
+    "item": "minecraft:lime_candle_cake",
+    "30px": "30px/Cake_with_Lime_Candle.png",
+    "60px": "60px/Cake_with_Lime_Candle.png"
+  },
+  {
+    "item": "minecraft:magenta_candle_cake",
+    "30px": "30px/Cake_with_Magenta_Candle.png",
+    "60px": "60px/Cake_with_Magenta_Candle.png"
+  },
+  {
+    "item": "minecraft:orange_candle_cake",
+    "30px": "30px/Cake_with_Orange_Candle.png",
+    "60px": "60px/Cake_with_Orange_Candle.png"
+  },
+  {
+    "item": "minecraft:pink_candle_cake",
+    "30px": "30px/Cake_with_Pink_Candle.png",
+    "60px": "60px/Cake_with_Pink_Candle.png"
+  },
+  {
+    "item": "minecraft:purple_candle_cake",
+    "30px": "30px/Cake_with_Purple_Candle.png",
+    "60px": "60px/Cake_with_Purple_Candle.png"
+  },
+  {
+    "item": "minecraft:red_candle_cake",
+    "30px": "30px/Cake_with_Red_Candle.png",
+    "60px": "60px/Cake_with_Red_Candle.png"
+  },
+  {
+    "item": "minecraft:white_candle_cake",
+    "30px": "30px/Cake_with_White_Candle.png",
+    "60px": "60px/Cake_with_White_Candle.png"
+  },
+  {
+    "item": "minecraft:yellow_candle_cake",
+    "30px": "30px/Cake_with_Yellow_Candle.png",
+    "60px": "60px/Cake_with_Yellow_Candle.png"
+  },
+  {
+    "item": "minecraft:calcite",
+    "30px": "30px/Calcite.png",
+    "60px": "60px/Calcite.png"
+  },
+  {
+    "item": "minecraft:candle",
+    "30px": "30px/Candle.png",
+    "60px": "60px/Candle.png"
+  },
+  {
+    "item": "minecraft:carrots",
+    "30px": "30px/Carrots.png",
+    "60px": "60px/Carrots.png"
+  },
+  {
+    "item": "minecraft:cartography_table",
+    "30px": "30px/Cartography_Table.png",
+    "60px": "60px/Cartography_Table.png"
+  },
+  {
+    "item": "minecraft:carved_pumpkin",
+    "30px": "30px/Carved_Pumpkin.png",
+    "60px": "60px/Carved_Pumpkin.png"
+  },
+  {
+    "item": "minecraft:cauldron",
+    "30px": "30px/Cauldron.png",
+    "60px": "60px/Cauldron.png"
+  },
+  {
+    "item": "minecraft:cave_vines",
+    "30px": "30px/Cave_Vines.png",
+    "60px": "60px/Cave_Vines.png"
+  },
+  {
+    "item": "minecraft:cave_vines_plant",
+    "30px": "30px/Cave_Vines_Plant.png",
+    "60px": "60px/Cave_Vines_Plant.png"
+  },
+  {
+    "item": "minecraft:cherry_button",
+    "30px": "30px/Cherry_Button.png",
+    "60px": "60px/Cherry_Button.png"
+  },
+  {
+    "item": "minecraft:cherry_door",
+    "30px": "30px/Cherry_Door.png",
+    "60px": "60px/Cherry_Door.png"
+  },
+  {
+    "item": "minecraft:cherry_fence",
+    "30px": "30px/Cherry_Fence.png",
+    "60px": "60px/Cherry_Fence.png"
+  },
+  {
+    "item": "minecraft:cherry_fence_gate",
+    "30px": "30px/Cherry_Fence_Gate.png",
+    "60px": "60px/Cherry_Fence_Gate.png"
+  },
+  {
+    "item": "minecraft:cherry_hanging_sign",
+    "30px": "30px/Cherry_Hanging_Sign.png",
+    "60px": "60px/Cherry_Hanging_Sign.png"
+  },
+  {
+    "item": "minecraft:cherry_leaves",
+    "30px": "30px/Cherry_Leaves.png",
+    "60px": "60px/Cherry_Leaves.png"
+  },
+  {
+    "item": "minecraft:cherry_log",
+    "30px": "30px/Cherry_Log.png",
+    "60px": "60px/Cherry_Log.png"
+  },
+  {
+    "item": "minecraft:cherry_planks",
+    "30px": "30px/Cherry_Planks.png",
+    "60px": "60px/Cherry_Planks.png"
+  },
+  {
+    "item": "minecraft:cherry_pressure_plate",
+    "30px": "30px/Cherry_Pressure_Plate.png",
+    "60px": "60px/Cherry_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:cherry_sapling",
+    "30px": "30px/Cherry_Sapling.png",
+    "60px": "60px/Cherry_Sapling.png"
+  },
+  {
+    "item": "minecraft:cherry_sign",
+    "30px": "30px/Cherry_Sign.png",
+    "60px": "60px/Cherry_Sign.png"
+  },
+  {
+    "item": "minecraft:cherry_slab",
+    "30px": "30px/Cherry_Slab.png",
+    "60px": "60px/Cherry_Slab.png"
+  },
+  {
+    "item": "minecraft:cherry_stairs",
+    "30px": "30px/Cherry_Stairs.png",
+    "60px": "60px/Cherry_Stairs.png"
+  },
+  {
+    "item": "minecraft:cherry_trapdoor",
+    "30px": "30px/Cherry_Trapdoor.png",
+    "60px": "60px/Cherry_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:cherry_wood",
+    "30px": "30px/Cherry_Wood.png",
+    "60px": "60px/Cherry_Wood.png"
+  },
+  {
+    "item": "minecraft:chest",
+    "30px": "30px/Chest.png",
+    "60px": "60px/Chest.png"
+  },
+  {
+    "item": "minecraft:chipped_anvil",
+    "30px": "30px/Chipped_Anvil.png",
+    "60px": "60px/Chipped_Anvil.png"
+  },
+  {
+    "item": "minecraft:chiseled_bookshelf",
+    "30px": "30px/Chiseled_Bookshelf.png",
+    "60px": "60px/Chiseled_Bookshelf.png"
+  },
+  {
+    "item": "minecraft:chiseled_copper",
+    "30px": "30px/Chiseled_Copper.png",
+    "60px": "60px/Chiseled_Copper.png"
+  },
+  {
+    "item": "minecraft:chiseled_deepslate",
+    "30px": "30px/Chiseled_Deepslate.png",
+    "60px": "60px/Chiseled_Deepslate.png"
+  },
+  {
+    "item": "minecraft:chiseled_nether_bricks",
+    "30px": "30px/Chiseled_Nether_Bricks.png",
+    "60px": "60px/Chiseled_Nether_Bricks.png"
+  },
+  {
+    "item": "minecraft:chiseled_polished_blackstone",
+    "30px": "30px/Chiseled_Polished_Blackstone.png",
+    "60px": "60px/Chiseled_Polished_Blackstone.png"
+  },
+  {
+    "item": "minecraft:chiseled_quartz_block",
+    "30px": "30px/Chiseled_Quartz_Block.png",
+    "60px": "60px/Chiseled_Quartz_Block.png"
+  },
+  {
+    "item": "minecraft:chiseled_red_sandstone",
+    "30px": "30px/Chiseled_Red_Sandstone.png",
+    "60px": "60px/Chiseled_Red_Sandstone.png"
+  },
+  {
+    "item": "minecraft:chiseled_resin_bricks",
+    "30px": "30px/Chiseled_Resin_Bricks.png",
+    "60px": "60px/Chiseled_Resin_Bricks.png"
+  },
+  {
+    "item": "minecraft:chiseled_sandstone",
+    "30px": "30px/Chiseled_Sandstone.png",
+    "60px": "60px/Chiseled_Sandstone.png"
+  },
+  {
+    "item": "minecraft:chiseled_stone_bricks",
+    "30px": "30px/Chiseled_Stone_Bricks.png",
+    "60px": "60px/Chiseled_Stone_Bricks.png"
+  },
+  {
+    "item": "minecraft:chiseled_tuff",
+    "30px": "30px/Chiseled_Tuff.png",
+    "60px": "60px/Chiseled_Tuff.png"
+  },
+  {
+    "item": "minecraft:chiseled_tuff_bricks",
+    "30px": "30px/Chiseled_Tuff_Bricks.png",
+    "60px": "60px/Chiseled_Tuff_Bricks.png"
+  },
+  {
+    "item": "minecraft:chorus_flower",
+    "30px": "30px/Chorus_Flower.png",
+    "60px": "60px/Chorus_Flower.png"
+  },
+  {
+    "item": "minecraft:chorus_plant",
+    "30px": "30px/Chorus_Plant.png",
+    "60px": "60px/Chorus_Plant.png"
+  },
+  {
+    "item": "minecraft:clay",
+    "30px": "30px/Clay.png",
+    "60px": "60px/Clay.png"
+  },
+  {
+    "item": "minecraft:closed_eyeblossom",
+    "30px": "30px/Closed_Eyeblossom.png",
+    "60px": "60px/Closed_Eyeblossom.png"
+  },
+  {
+    "item": "minecraft:coal_ore",
+    "30px": "30px/Coal_Ore.png",
+    "60px": "60px/Coal_Ore.png"
+  },
+  {
+    "item": "minecraft:coarse_dirt",
+    "30px": "30px/Coarse_Dirt.png",
+    "60px": "60px/Coarse_Dirt.png"
+  },
+  {
+    "item": "minecraft:cobbled_deepslate",
+    "30px": "30px/Cobbled_Deepslate.png",
+    "60px": "60px/Cobbled_Deepslate.png"
+  },
+  {
+    "item": "minecraft:cobbled_deepslate_slab",
+    "30px": "30px/Cobbled_Deepslate_Slab.png",
+    "60px": "60px/Cobbled_Deepslate_Slab.png"
+  },
+  {
+    "item": "minecraft:cobbled_deepslate_stairs",
+    "30px": "30px/Cobbled_Deepslate_Stairs.png",
+    "60px": "60px/Cobbled_Deepslate_Stairs.png"
+  },
+  {
+    "item": "minecraft:cobbled_deepslate_wall",
+    "30px": "30px/Cobbled_Deepslate_Wall.png",
+    "60px": "60px/Cobbled_Deepslate_Wall.png"
+  },
+  {
+    "item": "minecraft:cobblestone",
+    "30px": "30px/Cobblestone.png",
+    "60px": "60px/Cobblestone.png"
+  },
+  {
+    "item": "minecraft:cobblestone_slab",
+    "30px": "30px/Cobblestone_Slab.png",
+    "60px": "60px/Cobblestone_Slab.png"
+  },
+  {
+    "item": "minecraft:cobblestone_stairs",
+    "30px": "30px/Cobblestone_Stairs.png",
+    "60px": "60px/Cobblestone_Stairs.png"
+  },
+  {
+    "item": "minecraft:cobblestone_wall",
+    "30px": "30px/Cobblestone_Wall.png",
+    "60px": "60px/Cobblestone_Wall.png"
+  },
+  {
+    "item": "minecraft:cobweb",
+    "30px": "30px/Cobweb.png",
+    "60px": "60px/Cobweb.png"
+  },
+  {
+    "item": "minecraft:cocoa",
+    "30px": "30px/Cocoa.png",
+    "60px": "60px/Cocoa.png"
+  },
+  {
+    "item": "minecraft:composter",
+    "30px": "30px/Composter.png",
+    "60px": "60px/Composter.png"
+  },
+  {
+    "item": "minecraft:conduit",
+    "30px": "30px/Conduit.png",
+    "60px": "60px/Conduit.png"
+  },
+  {
+    "item": "minecraft:copper_bulb",
+    "30px": "30px/Copper_Bulb.png",
+    "60px": "60px/Copper_Bulb.png"
+  },
+  {
+    "item": "minecraft:copper_door",
+    "30px": "30px/Copper_Door.png",
+    "60px": "60px/Copper_Door.png"
+  },
+  {
+    "item": "minecraft:copper_grate",
+    "30px": "30px/Copper_Grate.png",
+    "60px": "60px/Copper_Grate.png"
+  },
+  {
+    "item": "minecraft:copper_ore",
+    "30px": "30px/Copper_Ore.png",
+    "60px": "60px/Copper_Ore.png"
+  },
+  {
+    "item": "minecraft:copper_trapdoor",
+    "30px": "30px/Copper_Trapdoor.png",
+    "60px": "60px/Copper_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:cornflower",
+    "30px": "30px/Cornflower.png",
+    "60px": "60px/Cornflower.png"
+  },
+  {
+    "item": "minecraft:cracked_deepslate_bricks",
+    "30px": "30px/Cracked_Deepslate_Bricks.png",
+    "60px": "60px/Cracked_Deepslate_Bricks.png"
+  },
+  {
+    "item": "minecraft:cracked_deepslate_tiles",
+    "30px": "30px/Cracked_Deepslate_Tiles.png",
+    "60px": "60px/Cracked_Deepslate_Tiles.png"
+  },
+  {
+    "item": "minecraft:cracked_nether_bricks",
+    "30px": "30px/Cracked_Nether_Bricks.png",
+    "60px": "60px/Cracked_Nether_Bricks.png"
+  },
+  {
+    "item": "minecraft:cracked_polished_blackstone_bricks",
+    "30px": "30px/Cracked_Polished_Blackstone_Bricks.png",
+    "60px": "60px/Cracked_Polished_Blackstone_Bricks.png"
+  },
+  {
+    "item": "minecraft:cracked_stone_bricks",
+    "30px": "30px/Cracked_Stone_Bricks.png",
+    "60px": "60px/Cracked_Stone_Bricks.png"
+  },
+  {
+    "item": "minecraft:crafter",
+    "30px": "30px/Crafter.png",
+    "60px": "60px/Crafter.png"
+  },
+  {
+    "item": "minecraft:crafting_table",
+    "30px": "30px/Crafting_Table.png",
+    "60px": "60px/Crafting_Table.png"
+  },
+  {
+    "item": "minecraft:creaking_heart",
+    "30px": "30px/Creaking_Heart.png",
+    "60px": "60px/Creaking_Heart.png"
+  },
+  {
+    "item": "minecraft:creeper_head",
+    "30px": "30px/Creeper_Head.png",
+    "60px": "60px/Creeper_Head.png"
+  },
+  {
+    "item": "minecraft:crimson_button",
+    "30px": "30px/Crimson_Button.png",
+    "60px": "60px/Crimson_Button.png"
+  },
+  {
+    "item": "minecraft:crimson_door",
+    "30px": "30px/Crimson_Door.png",
+    "60px": "60px/Crimson_Door.png"
+  },
+  {
+    "item": "minecraft:crimson_fence",
+    "30px": "30px/Crimson_Fence.png",
+    "60px": "60px/Crimson_Fence.png"
+  },
+  {
+    "item": "minecraft:crimson_fence_gate",
+    "30px": "30px/Crimson_Fence_Gate.png",
+    "60px": "60px/Crimson_Fence_Gate.png"
+  },
+  {
+    "item": "minecraft:crimson_fungus",
+    "30px": "30px/Crimson_Fungus.png",
+    "60px": "60px/Crimson_Fungus.png"
+  },
+  {
+    "item": "minecraft:crimson_hanging_sign",
+    "30px": "30px/Crimson_Hanging_Sign.png",
+    "60px": "60px/Crimson_Hanging_Sign.png"
+  },
+  {
+    "item": "minecraft:crimson_nylium",
+    "30px": "30px/Crimson_Nylium.png",
+    "60px": "60px/Crimson_Nylium.png"
+  },
+  {
+    "item": "minecraft:crimson_planks",
+    "30px": "30px/Crimson_Planks.png",
+    "60px": "60px/Crimson_Planks.png"
+  },
+  {
+    "item": "minecraft:crimson_pressure_plate",
+    "30px": "30px/Crimson_Pressure_Plate.png",
+    "60px": "60px/Crimson_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:crimson_roots",
+    "30px": "30px/Crimson_Roots.png",
+    "60px": "60px/Crimson_Roots.png"
+  },
+  {
+    "item": "minecraft:crimson_sign",
+    "30px": "30px/Crimson_Sign.png",
+    "60px": "60px/Crimson_Sign.png"
+  },
+  {
+    "item": "minecraft:crimson_slab",
+    "30px": "30px/Crimson_Slab.png",
+    "60px": "60px/Crimson_Slab.png"
+  },
+  {
+    "item": "minecraft:crimson_stairs",
+    "30px": "30px/Crimson_Stairs.png",
+    "60px": "60px/Crimson_Stairs.png"
+  },
+  {
+    "item": "minecraft:crimson_trapdoor",
+    "30px": "30px/Crimson_Trapdoor.png",
+    "60px": "60px/Crimson_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:crying_obsidian",
+    "30px": "30px/Crying_Obsidian.png",
+    "60px": "60px/Crying_Obsidian.png"
+  },
+  {
+    "item": "minecraft:cut_copper",
+    "30px": "30px/Cut_Copper.png",
+    "60px": "60px/Cut_Copper.png"
+  },
+  {
+    "item": "minecraft:cut_copper_slab",
+    "30px": "30px/Cut_Copper_Slab.png",
+    "60px": "60px/Cut_Copper_Slab.png"
+  },
+  {
+    "item": "minecraft:cut_copper_stairs",
+    "30px": "30px/Cut_Copper_Stairs.png",
+    "60px": "60px/Cut_Copper_Stairs.png"
+  },
+  {
+    "item": "minecraft:cut_red_sandstone",
+    "30px": "30px/Cut_Red_Sandstone.png",
+    "60px": "60px/Cut_Red_Sandstone.png"
+  },
+  {
+    "item": "minecraft:cut_red_sandstone_slab",
+    "30px": "30px/Cut_Red_Sandstone_Slab.png",
+    "60px": "60px/Cut_Red_Sandstone_Slab.png"
+  },
+  {
+    "item": "minecraft:cut_sandstone",
+    "30px": "30px/Cut_Sandstone.png",
+    "60px": "60px/Cut_Sandstone.png"
+  },
+  {
+    "item": "minecraft:cut_sandstone_slab",
+    "30px": "30px/Cut_Sandstone_Slab.png",
+    "60px": "60px/Cut_Sandstone_Slab.png"
+  },
+  {
+    "item": "minecraft:cyan_bed",
+    "30px": "30px/Cyan_Bed.png",
+    "60px": "60px/Cyan_Bed.png"
+  },
+  {
+    "item": "minecraft:cyan_candle",
+    "30px": "30px/Cyan_Candle.png",
+    "60px": "60px/Cyan_Candle.png"
+  },
+  {
+    "item": "minecraft:cyan_carpet",
+    "30px": "30px/Cyan_Carpet.png",
+    "60px": "60px/Cyan_Carpet.png"
+  },
+  {
+    "item": "minecraft:cyan_concrete",
+    "30px": "30px/Cyan_Concrete.png",
+    "60px": "60px/Cyan_Concrete.png"
+  },
+  {
+    "item": "minecraft:cyan_concrete_powder",
+    "30px": "30px/Cyan_Concrete_Powder.png",
+    "60px": "60px/Cyan_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:cyan_glazed_terracotta",
+    "30px": "30px/Cyan_Glazed_Terracotta.png",
+    "60px": "60px/Cyan_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:cyan_shulker_box",
+    "30px": "30px/Cyan_Shulker_Box.png",
+    "60px": "60px/Cyan_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:cyan_stained_glass",
+    "30px": "30px/Cyan_Stained_Glass.png",
+    "60px": "60px/Cyan_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:cyan_stained_glass_pane",
+    "30px": "30px/Cyan_Stained_Glass_Pane.png",
+    "60px": "60px/Cyan_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:cyan_terracotta",
+    "30px": "30px/Cyan_Terracotta.png",
+    "60px": "60px/Cyan_Terracotta.png"
+  },
+  {
+    "item": "minecraft:cyan_wool",
+    "30px": "30px/Cyan_Wool.png",
+    "60px": "60px/Cyan_Wool.png"
+  },
+  {
+    "item": "minecraft:damaged_anvil",
+    "30px": "30px/Damaged_Anvil.png",
+    "60px": "60px/Damaged_Anvil.png"
+  },
+  {
+    "item": "minecraft:dandelion",
+    "30px": "30px/Dandelion.png",
+    "60px": "60px/Dandelion.png"
+  },
+  {
+    "item": "minecraft:dark_oak_button",
+    "30px": "30px/Dark_Oak_Button.png",
+    "60px": "60px/Dark_Oak_Button.png"
+  },
+  {
+    "item": "minecraft:dark_oak_door",
+    "30px": "30px/Dark_Oak_Door.png",
+    "60px": "60px/Dark_Oak_Door.png"
+  },
+  {
+    "item": "minecraft:dark_oak_fence",
+    "30px": "30px/Dark_Oak_Fence.png",
+    "60px": "60px/Dark_Oak_Fence.png"
+  },
+  {
+    "item": "minecraft:dark_oak_fence_gate",
+    "30px": "30px/Dark_Oak_Fence_Gate.png",
+    "60px": "60px/Dark_Oak_Fence_Gate.png"
+  },
+  {
+    "item": "minecraft:dark_oak_hanging_sign",
+    "30px": "30px/Dark_Oak_Hanging_Sign.png",
+    "60px": "60px/Dark_Oak_Hanging_Sign.png"
+  },
+  {
+    "item": "minecraft:dark_oak_leaves",
+    "30px": "30px/Dark_Oak_Leaves.png",
+    "60px": "60px/Dark_Oak_Leaves.png"
+  },
+  {
+    "item": "minecraft:dark_oak_log",
+    "30px": "30px/Dark_Oak_Log.png",
+    "60px": "60px/Dark_Oak_Log.png"
+  },
+  {
+    "item": "minecraft:dark_oak_planks",
+    "30px": "30px/Dark_Oak_Planks.png",
+    "60px": "60px/Dark_Oak_Planks.png"
+  },
+  {
+    "item": "minecraft:dark_oak_pressure_plate",
+    "30px": "30px/Dark_Oak_Pressure_Plate.png",
+    "60px": "60px/Dark_Oak_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:dark_oak_sapling",
+    "30px": "30px/Dark_Oak_Sapling.png",
+    "60px": "60px/Dark_Oak_Sapling.png"
+  },
+  {
+    "item": "minecraft:dark_oak_sign",
+    "30px": "30px/Dark_Oak_Sign.png",
+    "60px": "60px/Dark_Oak_Sign.png"
+  },
+  {
+    "item": "minecraft:dark_oak_slab",
+    "30px": "30px/Dark_Oak_Slab.png",
+    "60px": "60px/Dark_Oak_Slab.png"
+  },
+  {
+    "item": "minecraft:dark_oak_stairs",
+    "30px": "30px/Dark_Oak_Stairs.png",
+    "60px": "60px/Dark_Oak_Stairs.png"
+  },
+  {
+    "item": "minecraft:dark_oak_trapdoor",
+    "30px": "30px/Dark_Oak_Trapdoor.png",
+    "60px": "60px/Dark_Oak_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:dark_oak_wood",
+    "30px": "30px/Dark_Oak_Wood.png",
+    "60px": "60px/Dark_Oak_Wood.png"
+  },
+  {
+    "item": "minecraft:dark_prismarine",
+    "30px": "30px/Dark_Prismarine.png",
+    "60px": "60px/Dark_Prismarine.png"
+  },
+  {
+    "item": "minecraft:dark_prismarine_slab",
+    "30px": "30px/Dark_Prismarine_Slab.png",
+    "60px": "60px/Dark_Prismarine_Slab.png"
+  },
+  {
+    "item": "minecraft:dark_prismarine_stairs",
+    "30px": "30px/Dark_Prismarine_Stairs.png",
+    "60px": "60px/Dark_Prismarine_Stairs.png"
+  },
+  {
+    "item": "minecraft:daylight_detector",
+    "30px": "30px/Daylight_Detector.png",
+    "60px": "60px/Daylight_Detector.png"
+  },
+  {
+    "item": "minecraft:dead_brain_coral",
+    "30px": "30px/Dead_Brain_Coral.png",
+    "60px": "60px/Dead_Brain_Coral.png"
+  },
+  {
+    "item": "minecraft:dead_brain_coral_block",
+    "30px": "30px/Dead_Brain_Coral_Block.png",
+    "60px": "60px/Dead_Brain_Coral_Block.png"
+  },
+  {
+    "item": "minecraft:dead_brain_coral_fan",
+    "30px": "30px/Dead_Brain_Coral_Fan.png",
+    "60px": "60px/Dead_Brain_Coral_Fan.png"
+  },
+  {
+    "item": "minecraft:dead_brain_coral_wall_fan",
+    "30px": "30px/Dead_Brain_Coral_Wall_Fan.png",
+    "60px": "60px/Dead_Brain_Coral_Wall_Fan.png"
+  },
+  {
+    "item": "minecraft:dead_bubble_coral",
+    "30px": "30px/Dead_Bubble_Coral.png",
+    "60px": "60px/Dead_Bubble_Coral.png"
+  },
+  {
+    "item": "minecraft:dead_bubble_coral_block",
+    "30px": "30px/Dead_Bubble_Coral_Block.png",
+    "60px": "60px/Dead_Bubble_Coral_Block.png"
+  },
+  {
+    "item": "minecraft:dead_bubble_coral_fan",
+    "30px": "30px/Dead_Bubble_Coral_Fan.png",
+    "60px": "60px/Dead_Bubble_Coral_Fan.png"
+  },
+  {
+    "item": "minecraft:dead_bubble_coral_wall_fan",
+    "30px": "30px/Dead_Bubble_Coral_Wall_Fan.png",
+    "60px": "60px/Dead_Bubble_Coral_Wall_Fan.png"
+  },
+  {
+    "item": "minecraft:dead_bush",
+    "30px": "30px/Dead_Bush.png",
+    "60px": "60px/Dead_Bush.png"
+  },
+  {
+    "item": "minecraft:dead_fire_coral",
+    "30px": "30px/Dead_Fire_Coral.png",
+    "60px": "60px/Dead_Fire_Coral.png"
+  },
+  {
+    "item": "minecraft:dead_fire_coral_block",
+    "30px": "30px/Dead_Fire_Coral_Block.png",
+    "60px": "60px/Dead_Fire_Coral_Block.png"
+  },
+  {
+    "item": "minecraft:dead_fire_coral_fan",
+    "30px": "30px/Dead_Fire_Coral_Fan.png",
+    "60px": "60px/Dead_Fire_Coral_Fan.png"
+  },
+  {
+    "item": "minecraft:dead_fire_coral_wall_fan",
+    "30px": "30px/Dead_Fire_Coral_Wall_Fan.png",
+    "60px": "60px/Dead_Fire_Coral_Wall_Fan.png"
+  },
+  {
+    "item": "minecraft:dead_horn_coral",
+    "30px": "30px/Dead_Horn_Coral.png",
+    "60px": "60px/Dead_Horn_Coral.png"
+  },
+  {
+    "item": "minecraft:dead_horn_coral_block",
+    "30px": "30px/Dead_Horn_Coral_Block.png",
+    "60px": "60px/Dead_Horn_Coral_Block.png"
+  },
+  {
+    "item": "minecraft:dead_horn_coral_fan",
+    "30px": "30px/Dead_Horn_Coral_Fan.png",
+    "60px": "60px/Dead_Horn_Coral_Fan.png"
+  },
+  {
+    "item": "minecraft:dead_horn_coral_wall_fan",
+    "30px": "30px/Dead_Horn_Coral_Wall_Fan.png",
+    "60px": "60px/Dead_Horn_Coral_Wall_Fan.png"
+  },
+  {
+    "item": "minecraft:dead_tube_coral",
+    "30px": "30px/Dead_Tube_Coral.png",
+    "60px": "60px/Dead_Tube_Coral.png"
+  },
+  {
+    "item": "minecraft:dead_tube_coral_block",
+    "30px": "30px/Dead_Tube_Coral_Block.png",
+    "60px": "60px/Dead_Tube_Coral_Block.png"
+  },
+  {
+    "item": "minecraft:dead_tube_coral_fan",
+    "30px": "30px/Dead_Tube_Coral_Fan.png",
+    "60px": "60px/Dead_Tube_Coral_Fan.png"
+  },
+  {
+    "item": "minecraft:dead_tube_coral_wall_fan",
+    "30px": "30px/Dead_Tube_Coral_Wall_Fan.png",
+    "60px": "60px/Dead_Tube_Coral_Wall_Fan.png"
+  },
+  {
+    "item": "minecraft:decorated_pot",
+    "30px": "30px/Decorated_Pot.png",
+    "60px": "60px/Decorated_Pot.png"
+  },
+  {
+    "item": "minecraft:deepslate",
+    "30px": "30px/Deepslate.png",
+    "60px": "60px/Deepslate.png"
+  },
+  {
+    "item": "minecraft:deepslate_bricks",
+    "30px": "30px/Deepslate_Bricks.png",
+    "60px": "60px/Deepslate_Bricks.png"
+  },
+  {
+    "item": "minecraft:deepslate_brick_slab",
+    "30px": "30px/Deepslate_Brick_Slab.png",
+    "60px": "60px/Deepslate_Brick_Slab.png"
+  },
+  {
+    "item": "minecraft:deepslate_brick_stairs",
+    "30px": "30px/Deepslate_Brick_Stairs.png",
+    "60px": "60px/Deepslate_Brick_Stairs.png"
+  },
+  {
+    "item": "minecraft:deepslate_brick_wall",
+    "30px": "30px/Deepslate_Brick_Wall.png",
+    "60px": "60px/Deepslate_Brick_Wall.png"
+  },
+  {
+    "item": "minecraft:deepslate_coal_ore",
+    "30px": "30px/Deepslate_Coal_Ore.png",
+    "60px": "60px/Deepslate_Coal_Ore.png"
+  },
+  {
+    "item": "minecraft:deepslate_copper_ore",
+    "30px": "30px/Deepslate_Copper_Ore.png",
+    "60px": "60px/Deepslate_Copper_Ore.png"
+  },
+  {
+    "item": "minecraft:deepslate_diamond_ore",
+    "30px": "30px/Deepslate_Diamond_Ore.png",
+    "60px": "60px/Deepslate_Diamond_Ore.png"
+  },
+  {
+    "item": "minecraft:deepslate_emerald_ore",
+    "30px": "30px/Deepslate_Emerald_Ore.png",
+    "60px": "60px/Deepslate_Emerald_Ore.png"
+  },
+  {
+    "item": "minecraft:deepslate_gold_ore",
+    "30px": "30px/Deepslate_Gold_Ore.png",
+    "60px": "60px/Deepslate_Gold_Ore.png"
+  },
+  {
+    "item": "minecraft:deepslate_iron_ore",
+    "30px": "30px/Deepslate_Iron_Ore.png",
+    "60px": "60px/Deepslate_Iron_Ore.png"
+  },
+  {
+    "item": "minecraft:deepslate_lapis_ore",
+    "30px": "30px/Deepslate_Lapis_Lazuli_Ore.png",
+    "60px": "60px/Deepslate_Lapis_Lazuli_Ore.png"
+  },
+  {
+    "item": "minecraft:deepslate_redstone_ore",
+    "30px": "30px/Deepslate_Redstone_Ore.png",
+    "60px": "60px/Deepslate_Redstone_Ore.png"
+  },
+  {
+    "item": "minecraft:deepslate_tiles",
+    "30px": "30px/Deepslate_Tiles.png",
+    "60px": "60px/Deepslate_Tiles.png"
+  },
+  {
+    "item": "minecraft:deepslate_tile_slab",
+    "30px": "30px/Deepslate_Tile_Slab.png",
+    "60px": "60px/Deepslate_Tile_Slab.png"
+  },
+  {
+    "item": "minecraft:deepslate_tile_stairs",
+    "30px": "30px/Deepslate_Tile_Stairs.png",
+    "60px": "60px/Deepslate_Tile_Stairs.png"
+  },
+  {
+    "item": "minecraft:deepslate_tile_wall",
+    "30px": "30px/Deepslate_Tile_Wall.png",
+    "60px": "60px/Deepslate_Tile_Wall.png"
+  },
+  {
+    "item": "minecraft:detector_rail",
+    "30px": "30px/Detector_Rail.png",
+    "60px": "60px/Detector_Rail.png"
+  },
+  {
+    "item": "minecraft:diamond_ore",
+    "30px": "30px/Diamond_Ore.png",
+    "60px": "60px/Diamond_Ore.png"
+  },
+  {
+    "item": "minecraft:diorite",
+    "30px": "30px/Diorite.png",
+    "60px": "60px/Diorite.png"
+  },
+  {
+    "item": "minecraft:diorite_slab",
+    "30px": "30px/Diorite_Slab.png",
+    "60px": "60px/Diorite_Slab.png"
+  },
+  {
+    "item": "minecraft:diorite_stairs",
+    "30px": "30px/Diorite_Stairs.png",
+    "60px": "60px/Diorite_Stairs.png"
+  },
+  {
+    "item": "minecraft:diorite_wall",
+    "30px": "30px/Diorite_Wall.png",
+    "60px": "60px/Diorite_Wall.png"
+  },
+  {
+    "item": "minecraft:dirt",
+    "30px": "30px/Dirt.png",
+    "60px": "60px/Dirt.png"
+  },
+  {
+    "item": "minecraft:dirt_path",
+    "30px": "30px/Dirt_Path.png",
+    "60px": "60px/Dirt_Path.png"
+  },
+  {
+    "item": "minecraft:dispenser",
+    "30px": "30px/Dispenser.png",
+    "60px": "60px/Dispenser.png"
+  },
+  {
+    "item": "minecraft:dragon_egg",
+    "30px": "30px/Dragon_Egg.png",
+    "60px": "60px/Dragon_Egg.png"
+  },
+  {
+    "item": "minecraft:dragon_head",
+    "30px": "30px/Dragon_Head.png",
+    "60px": "60px/Dragon_Head.png"
+  },
+  {
+    "item": "minecraft:dried_ghast",
+    "30px": "30px/Dried_Ghast.png",
+    "60px": "60px/Dried_Ghast.png"
+  },
+  {
+    "item": "minecraft:dried_kelp_block",
+    "30px": "30px/Dried_Kelp_Block.png",
+    "60px": "60px/Dried_Kelp_Block.png"
+  },
+  {
+    "item": "minecraft:dripstone_block",
+    "30px": "30px/Dripstone_Block.png",
+    "60px": "60px/Dripstone_Block.png"
+  },
+  {
+    "item": "minecraft:dropper",
+    "30px": "30px/Dropper.png",
+    "60px": "60px/Dropper.png"
+  },
+  {
+    "item": "minecraft:emerald_ore",
+    "30px": "30px/Emerald_Ore.png",
+    "60px": "60px/Emerald_Ore.png"
+  },
+  {
+    "item": "minecraft:enchanting_table",
+    "30px": "30px/Enchanting_Table.png",
+    "60px": "60px/Enchanting_Table.png"
+  },
+  {
+    "item": "minecraft:ender_chest",
+    "30px": "30px/Ender_Chest.png",
+    "60px": "60px/Ender_Chest.png"
+  },
+  {
+    "item": "minecraft:end_portal_frame",
+    "30px": "30px/End_Portal_Frame.png",
+    "60px": "60px/End_Portal_Frame.png"
+  },
+  {
+    "item": "minecraft:end_rod",
+    "30px": "30px/End_Rod.png",
+    "60px": "60px/End_Rod.png"
+  },
+  {
+    "item": "minecraft:end_stone",
+    "30px": "30px/End_Stone.png",
+    "60px": "60px/End_Stone.png"
+  },
+  {
+    "item": "minecraft:end_stone_bricks",
+    "30px": "30px/End_Stone_Bricks.png",
+    "60px": "60px/End_Stone_Bricks.png"
+  },
+  {
+    "item": "minecraft:end_stone_brick_slab",
+    "30px": "30px/End_Stone_Brick_Slab.png",
+    "60px": "60px/End_Stone_Brick_Slab.png"
+  },
+  {
+    "item": "minecraft:end_stone_brick_stairs",
+    "30px": "30px/End_Stone_Brick_Stairs.png",
+    "60px": "60px/End_Stone_Brick_Stairs.png"
+  },
+  {
+    "item": "minecraft:end_stone_brick_wall",
+    "30px": "30px/End_Stone_Brick_Wall.png",
+    "60px": "60px/End_Stone_Brick_Wall.png"
+  },
+  {
+    "item": "minecraft:exposed_chiseled_copper",
+    "30px": "30px/Exposed_Chiseled_Copper.png",
+    "60px": "60px/Exposed_Chiseled_Copper.png"
+  },
+  {
+    "item": "minecraft:exposed_copper_bulb",
+    "30px": "30px/Exposed_Copper_Bulb.png",
+    "60px": "60px/Exposed_Copper_Bulb.png"
+  },
+  {
+    "item": "minecraft:exposed_copper_door",
+    "30px": "30px/Exposed_Copper_Door.png",
+    "60px": "60px/Exposed_Copper_Door.png"
+  },
+  {
+    "item": "minecraft:exposed_copper_grate",
+    "30px": "30px/Exposed_Copper_Grate.png",
+    "60px": "60px/Exposed_Copper_Grate.png"
+  },
+  {
+    "item": "minecraft:exposed_copper_trapdoor",
+    "30px": "30px/Exposed_Copper_Trapdoor.png",
+    "60px": "60px/Exposed_Copper_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:exposed_cut_copper",
+    "30px": "30px/Exposed_Cut_Copper.png",
+    "60px": "60px/Exposed_Cut_Copper.png"
+  },
+  {
+    "item": "minecraft:exposed_cut_copper_slab",
+    "30px": "30px/Exposed_Cut_Copper_Slab.png",
+    "60px": "60px/Exposed_Cut_Copper_Slab.png"
+  },
+  {
+    "item": "minecraft:exposed_cut_copper_stairs",
+    "30px": "30px/Exposed_Cut_Copper_Stairs.png",
+    "60px": "60px/Exposed_Cut_Copper_Stairs.png"
+  },
+  {
+    "item": "minecraft:farmland",
+    "30px": "30px/Farmland.png",
+    "60px": "60px/Farmland.png"
+  },
+  {
+    "item": "minecraft:fern",
+    "30px": "30px/Fern.png",
+    "60px": "60px/Fern.png"
+  },
+  {
+    "item": "minecraft:firefly_bush",
+    "30px": "30px/Firefly_Bush.png",
+    "60px": "60px/Firefly_Bush.png"
+  },
+  {
+    "item": "minecraft:fire_coral",
+    "30px": "30px/Fire_Coral.png",
+    "60px": "60px/Fire_Coral.png"
+  },
+  {
+    "item": "minecraft:fire_coral_block",
+    "30px": "30px/Fire_Coral_Block.png",
+    "60px": "60px/Fire_Coral_Block.png"
+  },
+  {
+    "item": "minecraft:fire_coral_fan",
+    "30px": "30px/Fire_Coral_Fan.png",
+    "60px": "60px/Fire_Coral_Fan.png"
+  },
+  {
+    "item": "minecraft:fire_coral_wall_fan",
+    "30px": "30px/Fire_Coral_Wall_Fan.png",
+    "60px": "60px/Fire_Coral_Wall_Fan.png"
+  },
+  {
+    "item": "minecraft:fletching_table",
+    "30px": "30px/Fletching_Table.png",
+    "60px": "60px/Fletching_Table.png"
+  },
+  {
+    "item": "minecraft:flowering_azalea",
+    "30px": "30px/Flowering_Azalea.png",
+    "60px": "60px/Flowering_Azalea.png"
+  },
+  {
+    "item": "minecraft:flowering_azalea_leaves",
+    "30px": "30px/Flowering_Azalea_Leaves.png",
+    "60px": "60px/Flowering_Azalea_Leaves.png"
+  },
+  {
+    "item": "minecraft:flower_pot",
+    "30px": "30px/Flower_Pot.png",
+    "60px": "60px/Flower_Pot.png"
+  },
+  {
+    "item": "minecraft:frogspawn",
+    "30px": "30px/Frogspawn.png",
+    "60px": "60px/Frogspawn.png"
+  },
+  {
+    "item": "minecraft:frosted_ice",
+    "30px": "30px/Frosted_Ice.png",
+    "60px": "60px/Frosted_Ice.png"
+  },
+  {
+    "item": "minecraft:furnace",
+    "30px": "30px/Furnace.png",
+    "60px": "60px/Furnace.png"
+  },
+  {
+    "item": "minecraft:gilded_blackstone",
+    "30px": "30px/Gilded_Blackstone.png",
+    "60px": "60px/Gilded_Blackstone.png"
+  },
+  {
+    "item": "minecraft:glass",
+    "30px": "30px/Glass.png",
+    "60px": "60px/Glass.png"
+  },
+  {
+    "item": "minecraft:glass_pane",
+    "30px": "30px/Glass_Pane.png",
+    "60px": "60px/Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:glowstone",
+    "30px": "30px/Glowstone.png",
+    "60px": "60px/Glowstone.png"
+  },
+  {
+    "item": "minecraft:glow_lichen",
+    "30px": "30px/Glow_Lichen.png",
+    "60px": "60px/Glow_Lichen.png"
+  },
+  {
+    "item": "minecraft:gold_ore",
+    "30px": "30px/Gold_Ore.png",
+    "60px": "60px/Gold_Ore.png"
+  },
+  {
+    "item": "minecraft:granite",
+    "30px": "30px/Granite.png",
+    "60px": "60px/Granite.png"
+  },
+  {
+    "item": "minecraft:granite_slab",
+    "30px": "30px/Granite_Slab.png",
+    "60px": "60px/Granite_Slab.png"
+  },
+  {
+    "item": "minecraft:granite_stairs",
+    "30px": "30px/Granite_Stairs.png",
+    "60px": "60px/Granite_Stairs.png"
+  },
+  {
+    "item": "minecraft:granite_wall",
+    "30px": "30px/Granite_Wall.png",
+    "60px": "60px/Granite_Wall.png"
+  },
+  {
+    "item": "minecraft:grass_block",
+    "30px": "30px/Grass_Block.png",
+    "60px": "60px/Grass_Block.png"
+  },
+  {
+    "item": "minecraft:gravel",
+    "30px": "30px/Gravel.png",
+    "60px": "60px/Gravel.png"
+  },
+  {
+    "item": "minecraft:gray_bed",
+    "30px": "30px/Gray_Bed.png",
+    "60px": "60px/Gray_Bed.png"
+  },
+  {
+    "item": "minecraft:gray_candle",
+    "30px": "30px/Gray_Candle.png",
+    "60px": "60px/Gray_Candle.png"
+  },
+  {
+    "item": "minecraft:gray_carpet",
+    "30px": "30px/Gray_Carpet.png",
+    "60px": "60px/Gray_Carpet.png"
+  },
+  {
+    "item": "minecraft:gray_concrete",
+    "30px": "30px/Gray_Concrete.png",
+    "60px": "60px/Gray_Concrete.png"
+  },
+  {
+    "item": "minecraft:gray_concrete_powder",
+    "30px": "30px/Gray_Concrete_Powder.png",
+    "60px": "60px/Gray_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:gray_glazed_terracotta",
+    "30px": "30px/Gray_Glazed_Terracotta.png",
+    "60px": "60px/Gray_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:gray_shulker_box",
+    "30px": "30px/Gray_Shulker_Box.png",
+    "60px": "60px/Gray_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:gray_stained_glass",
+    "30px": "30px/Gray_Stained_Glass.png",
+    "60px": "60px/Gray_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:gray_stained_glass_pane",
+    "30px": "30px/Gray_Stained_Glass_Pane.png",
+    "60px": "60px/Gray_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:gray_terracotta",
+    "30px": "30px/Gray_Terracotta.png",
+    "60px": "60px/Gray_Terracotta.png"
+  },
+  {
+    "item": "minecraft:gray_wool",
+    "30px": "30px/Gray_Wool.png",
+    "60px": "60px/Gray_Wool.png"
+  },
+  {
+    "item": "minecraft:green_bed",
+    "30px": "30px/Green_Bed.png",
+    "60px": "60px/Green_Bed.png"
+  },
+  {
+    "item": "minecraft:green_candle",
+    "30px": "30px/Green_Candle.png",
+    "60px": "60px/Green_Candle.png"
+  },
+  {
+    "item": "minecraft:green_carpet",
+    "30px": "30px/Green_Carpet.png",
+    "60px": "60px/Green_Carpet.png"
+  },
+  {
+    "item": "minecraft:green_concrete",
+    "30px": "30px/Green_Concrete.png",
+    "60px": "60px/Green_Concrete.png"
+  },
+  {
+    "item": "minecraft:green_concrete_powder",
+    "30px": "30px/Green_Concrete_Powder.png",
+    "60px": "60px/Green_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:green_glazed_terracotta",
+    "30px": "30px/Green_Glazed_Terracotta.png",
+    "60px": "60px/Green_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:green_shulker_box",
+    "30px": "30px/Green_Shulker_Box.png",
+    "60px": "60px/Green_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:green_stained_glass",
+    "30px": "30px/Green_Stained_Glass.png",
+    "60px": "60px/Green_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:green_stained_glass_pane",
+    "30px": "30px/Green_Stained_Glass_Pane.png",
+    "60px": "60px/Green_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:green_terracotta",
+    "30px": "30px/Green_Terracotta.png",
+    "60px": "60px/Green_Terracotta.png"
+  },
+  {
+    "item": "minecraft:green_wool",
+    "30px": "30px/Green_Wool.png",
+    "60px": "60px/Green_Wool.png"
+  },
+  {
+    "item": "minecraft:grindstone",
+    "30px": "30px/Grindstone.png",
+    "60px": "60px/Grindstone.png"
+  },
+  {
+    "item": "minecraft:hanging_roots",
+    "30px": "30px/Hanging_Roots.png",
+    "60px": "60px/Hanging_Roots.png"
+  },
+  {
+    "item": "minecraft:hay_block",
+    "30px": "30px/Hay_Bale.png",
+    "60px": "60px/Hay_Bale.png"
+  },
+  {
+    "item": "minecraft:heavy_core",
+    "30px": "30px/Heavy_Core.png",
+    "60px": "60px/Heavy_Core.png"
+  },
+  {
+    "item": "minecraft:heavy_weighted_pressure_plate",
+    "30px": "30px/Heavy_Weighted_Pressure_Plate.png",
+    "60px": "60px/Heavy_Weighted_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:honeycomb_block",
+    "30px": "30px/Honeycomb_Block.png",
+    "60px": "60px/Honeycomb_Block.png"
+  },
+  {
+    "item": "minecraft:honey_block",
+    "30px": "30px/Honey_Block.png",
+    "60px": "60px/Honey_Block.png"
+  },
+  {
+    "item": "minecraft:hopper",
+    "30px": "30px/Hopper.png",
+    "60px": "60px/Hopper.png"
+  },
+  {
+    "item": "minecraft:horn_coral",
+    "30px": "30px/Horn_Coral.png",
+    "60px": "60px/Horn_Coral.png"
+  },
+  {
+    "item": "minecraft:horn_coral_block",
+    "30px": "30px/Horn_Coral_Block.png",
+    "60px": "60px/Horn_Coral_Block.png"
+  },
+  {
+    "item": "minecraft:horn_coral_fan",
+    "30px": "30px/Horn_Coral_Fan.png",
+    "60px": "60px/Horn_Coral_Fan.png"
+  },
+  {
+    "item": "minecraft:horn_coral_wall_fan",
+    "30px": "30px/Horn_Coral_Wall_Fan.png",
+    "60px": "60px/Horn_Coral_Wall_Fan.png"
+  },
+  {
+    "item": "minecraft:ice",
+    "30px": "30px/Ice.png",
+    "60px": "60px/Ice.png"
+  },
+  {
+    "item": "minecraft:iron_bars",
+    "30px": "30px/Iron_Bars.png",
+    "60px": "60px/Iron_Bars.png"
+  },
+  {
+    "item": "minecraft:iron_door",
+    "30px": "30px/Iron_Door.png",
+    "60px": "60px/Iron_Door.png"
+  },
+  {
+    "item": "minecraft:iron_ore",
+    "30px": "30px/Iron_Ore.png",
+    "60px": "60px/Iron_Ore.png"
+  },
+  {
+    "item": "minecraft:iron_trapdoor",
+    "30px": "30px/Iron_Trapdoor.png",
+    "60px": "60px/Iron_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:jack_o_lantern",
+    "30px": "30px/Jack_o'Lantern.png",
+    "60px": "60px/Jack_o'Lantern.png"
+  },
+  {
+    "item": "minecraft:jigsaw",
+    "30px": "30px/Jigsaw_Block.png",
+    "60px": "60px/Jigsaw_Block.png"
+  },
+  {
+    "item": "minecraft:jukebox",
+    "30px": "30px/Jukebox.png",
+    "60px": "60px/Jukebox.png"
+  },
+  {
+    "item": "minecraft:jungle_button",
+    "30px": "30px/Jungle_Button.png",
+    "60px": "60px/Jungle_Button.png"
+  },
+  {
+    "item": "minecraft:jungle_door",
+    "30px": "30px/Jungle_Door.png",
+    "60px": "60px/Jungle_Door.png"
+  },
+  {
+    "item": "minecraft:jungle_fence",
+    "30px": "30px/Jungle_Fence.png",
+    "60px": "60px/Jungle_Fence.png"
+  },
+  {
+    "item": "minecraft:jungle_fence_gate",
+    "30px": "30px/Jungle_Fence_Gate.png",
+    "60px": "60px/Jungle_Fence_Gate.png"
+  },
+  {
+    "item": "minecraft:jungle_hanging_sign",
+    "30px": "30px/Jungle_Hanging_Sign.png",
+    "60px": "60px/Jungle_Hanging_Sign.png"
+  },
+  {
+    "item": "minecraft:jungle_leaves",
+    "30px": "30px/Jungle_Leaves.png",
+    "60px": "60px/Jungle_Leaves.png"
+  },
+  {
+    "item": "minecraft:jungle_log",
+    "30px": "30px/Jungle_Log.png",
+    "60px": "60px/Jungle_Log.png"
+  },
+  {
+    "item": "minecraft:jungle_planks",
+    "30px": "30px/Jungle_Planks.png",
+    "60px": "60px/Jungle_Planks.png"
+  },
+  {
+    "item": "minecraft:jungle_pressure_plate",
+    "30px": "30px/Jungle_Pressure_Plate.png",
+    "60px": "60px/Jungle_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:jungle_sapling",
+    "30px": "30px/Jungle_Sapling.png",
+    "60px": "60px/Jungle_Sapling.png"
+  },
+  {
+    "item": "minecraft:jungle_sign",
+    "30px": "30px/Jungle_Sign.png",
+    "60px": "60px/Jungle_Sign.png"
+  },
+  {
+    "item": "minecraft:jungle_slab",
+    "30px": "30px/Jungle_Slab.png",
+    "60px": "60px/Jungle_Slab.png"
+  },
+  {
+    "item": "minecraft:jungle_stairs",
+    "30px": "30px/Jungle_Stairs.png",
+    "60px": "60px/Jungle_Stairs.png"
+  },
+  {
+    "item": "minecraft:jungle_trapdoor",
+    "30px": "30px/Jungle_Trapdoor.png",
+    "60px": "60px/Jungle_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:jungle_wood",
+    "30px": "30px/Jungle_Wood.png",
+    "60px": "60px/Jungle_Wood.png"
+  },
+  {
+    "item": "minecraft:kelp",
+    "30px": "30px/Kelp.png",
+    "60px": "60px/Kelp.png"
+  },
+  {
+    "item": "minecraft:kelp_plant",
+    "30px": "30px/Kelp_Plant.png",
+    "60px": "60px/Kelp_Plant.png"
+  },
+  {
+    "item": "minecraft:ladder",
+    "30px": "30px/Ladder.png",
+    "60px": "60px/Ladder.png"
+  },
+  {
+    "item": "minecraft:lapis_ore",
+    "30px": "30px/Lapis_Lazuli_Ore.png",
+    "60px": "60px/Lapis_Lazuli_Ore.png"
+  },
+  {
+    "item": "minecraft:large_amethyst_bud",
+    "30px": "30px/Large_Amethyst_Bud.png",
+    "60px": "60px/Large_Amethyst_Bud.png"
+  },
+  {
+    "item": "minecraft:large_fern",
+    "30px": "30px/Large_Fern.png",
+    "60px": "60px/Large_Fern.png"
+  },
+  {
+    "item": "minecraft:lava_cauldron",
+    "30px": "30px/Lava_Cauldron.png",
+    "60px": "60px/Lava_Cauldron.png"
+  },
+  {
+    "item": "minecraft:lectern",
+    "30px": "30px/Lectern.png",
+    "60px": "60px/Lectern.png"
+  },
+  {
+    "item": "minecraft:light",
+    "30px": "30px/Light.png",
+    "60px": "60px/Light.png"
+  },
+  {
+    "item": "minecraft:lightning_rod",
+    "30px": "30px/Lightning_Rod.png",
+    "60px": "60px/Lightning_Rod.png"
+  },
+  {
+    "item": "minecraft:light_blue_bed",
+    "30px": "30px/Light_Blue_Bed.png",
+    "60px": "60px/Light_Blue_Bed.png"
+  },
+  {
+    "item": "minecraft:light_blue_candle",
+    "30px": "30px/Light_Blue_Candle.png",
+    "60px": "60px/Light_Blue_Candle.png"
+  },
+  {
+    "item": "minecraft:light_blue_carpet",
+    "30px": "30px/Light_Blue_Carpet.png",
+    "60px": "60px/Light_Blue_Carpet.png"
+  },
+  {
+    "item": "minecraft:light_blue_concrete",
+    "30px": "30px/Light_Blue_Concrete.png",
+    "60px": "60px/Light_Blue_Concrete.png"
+  },
+  {
+    "item": "minecraft:light_blue_concrete_powder",
+    "30px": "30px/Light_Blue_Concrete_Powder.png",
+    "60px": "60px/Light_Blue_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:light_blue_glazed_terracotta",
+    "30px": "30px/Light_Blue_Glazed_Terracotta.png",
+    "60px": "60px/Light_Blue_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:light_blue_shulker_box",
+    "30px": "30px/Light_Blue_Shulker_Box.png",
+    "60px": "60px/Light_Blue_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:light_blue_stained_glass",
+    "30px": "30px/Light_Blue_Stained_Glass.png",
+    "60px": "60px/Light_Blue_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:light_blue_stained_glass_pane",
+    "30px": "30px/Light_Blue_Stained_Glass_Pane.png",
+    "60px": "60px/Light_Blue_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:light_blue_terracotta",
+    "30px": "30px/Light_Blue_Terracotta.png",
+    "60px": "60px/Light_Blue_Terracotta.png"
+  },
+  {
+    "item": "minecraft:light_blue_wool",
+    "30px": "30px/Light_Blue_Wool.png",
+    "60px": "60px/Light_Blue_Wool.png"
+  },
+  {
+    "item": "minecraft:light_gray_bed",
+    "30px": "30px/Light_Gray_Bed.png",
+    "60px": "60px/Light_Gray_Bed.png"
+  },
+  {
+    "item": "minecraft:light_gray_candle",
+    "30px": "30px/Light_Gray_Candle.png",
+    "60px": "60px/Light_Gray_Candle.png"
+  },
+  {
+    "item": "minecraft:light_gray_carpet",
+    "30px": "30px/Light_Gray_Carpet.png",
+    "60px": "60px/Light_Gray_Carpet.png"
+  },
+  {
+    "item": "minecraft:light_gray_concrete",
+    "30px": "30px/Light_Gray_Concrete.png",
+    "60px": "60px/Light_Gray_Concrete.png"
+  },
+  {
+    "item": "minecraft:light_gray_concrete_powder",
+    "30px": "30px/Light_Gray_Concrete_Powder.png",
+    "60px": "60px/Light_Gray_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:light_gray_glazed_terracotta",
+    "30px": "30px/Light_Gray_Glazed_Terracotta.png",
+    "60px": "60px/Light_Gray_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:light_gray_shulker_box",
+    "30px": "30px/Light_Gray_Shulker_Box.png",
+    "60px": "60px/Light_Gray_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:light_gray_stained_glass",
+    "30px": "30px/Light_Gray_Stained_Glass.png",
+    "60px": "60px/Light_Gray_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:light_gray_stained_glass_pane",
+    "30px": "30px/Light_Gray_Stained_Glass_Pane.png",
+    "60px": "60px/Light_Gray_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:light_gray_terracotta",
+    "30px": "30px/Light_Gray_Terracotta.png",
+    "60px": "60px/Light_Gray_Terracotta.png"
+  },
+  {
+    "item": "minecraft:light_gray_wool",
+    "30px": "30px/Light_Gray_Wool.png",
+    "60px": "60px/Light_Gray_Wool.png"
+  },
+  {
+    "item": "minecraft:light_weighted_pressure_plate",
+    "30px": "30px/Light_Weighted_Pressure_Plate.png",
+    "60px": "60px/Light_Weighted_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:lilac",
+    "30px": "30px/Lilac.png",
+    "60px": "60px/Lilac.png"
+  },
+  {
+    "item": "minecraft:lily_of_the_valley",
+    "30px": "30px/Lily_of_the_Valley.png",
+    "60px": "60px/Lily_of_the_Valley.png"
+  },
+  {
+    "item": "minecraft:lily_pad",
+    "30px": "30px/Lily_Pad.png",
+    "60px": "60px/Lily_Pad.png"
+  },
+  {
+    "item": "minecraft:lime_bed",
+    "30px": "30px/Lime_Bed.png",
+    "60px": "60px/Lime_Bed.png"
+  },
+  {
+    "item": "minecraft:lime_candle",
+    "30px": "30px/Lime_Candle.png",
+    "60px": "60px/Lime_Candle.png"
+  },
+  {
+    "item": "minecraft:lime_carpet",
+    "30px": "30px/Lime_Carpet.png",
+    "60px": "60px/Lime_Carpet.png"
+  },
+  {
+    "item": "minecraft:lime_concrete",
+    "30px": "30px/Lime_Concrete.png",
+    "60px": "60px/Lime_Concrete.png"
+  },
+  {
+    "item": "minecraft:lime_concrete_powder",
+    "30px": "30px/Lime_Concrete_Powder.png",
+    "60px": "60px/Lime_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:lime_glazed_terracotta",
+    "30px": "30px/Lime_Glazed_Terracotta.png",
+    "60px": "60px/Lime_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:lime_shulker_box",
+    "30px": "30px/Lime_Shulker_Box.png",
+    "60px": "60px/Lime_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:lime_stained_glass",
+    "30px": "30px/Lime_Stained_Glass.png",
+    "60px": "60px/Lime_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:lime_stained_glass_pane",
+    "30px": "30px/Lime_Stained_Glass_Pane.png",
+    "60px": "60px/Lime_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:lime_terracotta",
+    "30px": "30px/Lime_Terracotta.png",
+    "60px": "60px/Lime_Terracotta.png"
+  },
+  {
+    "item": "minecraft:lime_wool",
+    "30px": "30px/Lime_Wool.png",
+    "60px": "60px/Lime_Wool.png"
+  },
+  {
+    "item": "minecraft:lodestone",
+    "30px": "30px/Lodestone.png",
+    "60px": "60px/Lodestone.png"
+  },
+  {
+    "item": "minecraft:loom",
+    "30px": "30px/Loom.png",
+    "60px": "60px/Loom.png"
+  },
+  {
+    "item": "minecraft:magenta_bed",
+    "30px": "30px/Magenta_Bed.png",
+    "60px": "60px/Magenta_Bed.png"
+  },
+  {
+    "item": "minecraft:magenta_candle",
+    "30px": "30px/Magenta_Candle.png",
+    "60px": "60px/Magenta_Candle.png"
+  },
+  {
+    "item": "minecraft:magenta_carpet",
+    "30px": "30px/Magenta_Carpet.png",
+    "60px": "60px/Magenta_Carpet.png"
+  },
+  {
+    "item": "minecraft:magenta_concrete",
+    "30px": "30px/Magenta_Concrete.png",
+    "60px": "60px/Magenta_Concrete.png"
+  },
+  {
+    "item": "minecraft:magenta_concrete_powder",
+    "30px": "30px/Magenta_Concrete_Powder.png",
+    "60px": "60px/Magenta_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:magenta_glazed_terracotta",
+    "30px": "30px/Magenta_Glazed_Terracotta.png",
+    "60px": "60px/Magenta_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:magenta_shulker_box",
+    "30px": "30px/Magenta_Shulker_Box.png",
+    "60px": "60px/Magenta_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:magenta_stained_glass",
+    "30px": "30px/Magenta_Stained_Glass.png",
+    "60px": "60px/Magenta_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:magenta_stained_glass_pane",
+    "30px": "30px/Magenta_Stained_Glass_Pane.png",
+    "60px": "60px/Magenta_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:magenta_terracotta",
+    "30px": "30px/Magenta_Terracotta.png",
+    "60px": "60px/Magenta_Terracotta.png"
+  },
+  {
+    "item": "minecraft:magenta_wool",
+    "30px": "30px/Magenta_Wool.png",
+    "60px": "60px/Magenta_Wool.png"
+  },
+  {
+    "item": "minecraft:magma_block",
+    "30px": "30px/Magma_Block.png",
+    "60px": "60px/Magma_Block.png"
+  },
+  {
+    "item": "minecraft:mangrove_button",
+    "30px": "30px/Mangrove_Button.png",
+    "60px": "60px/Mangrove_Button.png"
+  },
+  {
+    "item": "minecraft:mangrove_door",
+    "30px": "30px/Mangrove_Door.png",
+    "60px": "60px/Mangrove_Door.png"
+  },
+  {
+    "item": "minecraft:mangrove_fence",
+    "30px": "30px/Mangrove_Fence.png",
+    "60px": "60px/Mangrove_Fence.png"
+  },
+  {
+    "item": "minecraft:mangrove_fence_gate",
+    "30px": "30px/Mangrove_Fence_Gate.png",
+    "60px": "60px/Mangrove_Fence_Gate.png"
+  },
+  {
+    "item": "minecraft:mangrove_hanging_sign",
+    "30px": "30px/Mangrove_Hanging_Sign.png",
+    "60px": "60px/Mangrove_Hanging_Sign.png"
+  },
+  {
+    "item": "minecraft:mangrove_leaves",
+    "30px": "30px/Mangrove_Leaves.png",
+    "60px": "60px/Mangrove_Leaves.png"
+  },
+  {
+    "item": "minecraft:mangrove_log",
+    "30px": "30px/Mangrove_Log.png",
+    "60px": "60px/Mangrove_Log.png"
+  },
+  {
+    "item": "minecraft:mangrove_planks",
+    "30px": "30px/Mangrove_Planks.png",
+    "60px": "60px/Mangrove_Planks.png"
+  },
+  {
+    "item": "minecraft:mangrove_pressure_plate",
+    "30px": "30px/Mangrove_Pressure_Plate.png",
+    "60px": "60px/Mangrove_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:mangrove_propagule",
+    "30px": "30px/Mangrove_Propagule.png",
+    "60px": "60px/Mangrove_Propagule.png"
+  },
+  {
+    "item": "minecraft:mangrove_roots",
+    "30px": "30px/Mangrove_Roots.png",
+    "60px": "60px/Mangrove_Roots.png"
+  },
+  {
+    "item": "minecraft:mangrove_sign",
+    "30px": "30px/Mangrove_Sign.png",
+    "60px": "60px/Mangrove_Sign.png"
+  },
+  {
+    "item": "minecraft:mangrove_slab",
+    "30px": "30px/Mangrove_Slab.png",
+    "60px": "60px/Mangrove_Slab.png"
+  },
+  {
+    "item": "minecraft:mangrove_stairs",
+    "30px": "30px/Mangrove_Stairs.png",
+    "60px": "60px/Mangrove_Stairs.png"
+  },
+  {
+    "item": "minecraft:mangrove_trapdoor",
+    "30px": "30px/Mangrove_Trapdoor.png",
+    "60px": "60px/Mangrove_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:mangrove_wood",
+    "30px": "30px/Mangrove_Wood.png",
+    "60px": "60px/Mangrove_Wood.png"
+  },
+  {
+    "item": "minecraft:medium_amethyst_bud",
+    "30px": "30px/Medium_Amethyst_Bud.png",
+    "60px": "60px/Medium_Amethyst_Bud.png"
+  },
+  {
+    "item": "minecraft:melon",
+    "30px": "30px/Melon.png",
+    "60px": "60px/Melon.png"
+  },
+  {
+    "item": "minecraft:spawner",
+    "30px": "30px/Monster_Spawner.png",
+    "60px": "60px/Monster_Spawner.png"
+  },
+  {
+    "item": "minecraft:mossy_cobblestone",
+    "30px": "30px/Mossy_Cobblestone.png",
+    "60px": "60px/Mossy_Cobblestone.png"
+  },
+  {
+    "item": "minecraft:mossy_cobblestone_slab",
+    "30px": "30px/Mossy_Cobblestone_Slab.png",
+    "60px": "60px/Mossy_Cobblestone_Slab.png"
+  },
+  {
+    "item": "minecraft:mossy_cobblestone_stairs",
+    "30px": "30px/Mossy_Cobblestone_Stairs.png",
+    "60px": "60px/Mossy_Cobblestone_Stairs.png"
+  },
+  {
+    "item": "minecraft:mossy_cobblestone_wall",
+    "30px": "30px/Mossy_Cobblestone_Wall.png",
+    "60px": "60px/Mossy_Cobblestone_Wall.png"
+  },
+  {
+    "item": "minecraft:mossy_stone_bricks",
+    "30px": "30px/Mossy_Stone_Bricks.png",
+    "60px": "60px/Mossy_Stone_Bricks.png"
+  },
+  {
+    "item": "minecraft:mossy_stone_brick_slab",
+    "30px": "30px/Mossy_Stone_Brick_Slab.png",
+    "60px": "60px/Mossy_Stone_Brick_Slab.png"
+  },
+  {
+    "item": "minecraft:mossy_stone_brick_stairs",
+    "30px": "30px/Mossy_Stone_Brick_Stairs.png",
+    "60px": "60px/Mossy_Stone_Brick_Stairs.png"
+  },
+  {
+    "item": "minecraft:mossy_stone_brick_wall",
+    "30px": "30px/Mossy_Stone_Brick_Wall.png",
+    "60px": "60px/Mossy_Stone_Brick_Wall.png"
+  },
+  {
+    "item": "minecraft:moss_block",
+    "30px": "30px/Moss_Block.png",
+    "60px": "60px/Moss_Block.png"
+  },
+  {
+    "item": "minecraft:moss_carpet",
+    "30px": "30px/Moss_Carpet.png",
+    "60px": "60px/Moss_Carpet.png"
+  },
+  {
+    "item": "minecraft:mud",
+    "30px": "30px/Mud.png",
+    "60px": "60px/Mud.png"
+  },
+  {
+    "item": "minecraft:muddy_mangrove_roots",
+    "30px": "30px/Muddy_Mangrove_Roots.png",
+    "60px": "60px/Muddy_Mangrove_Roots.png"
+  },
+  {
+    "item": "minecraft:mud_bricks",
+    "30px": "30px/Mud_Bricks.png",
+    "60px": "60px/Mud_Bricks.png"
+  },
+  {
+    "item": "minecraft:mud_brick_slab",
+    "30px": "30px/Mud_Brick_Slab.png",
+    "60px": "60px/Mud_Brick_Slab.png"
+  },
+  {
+    "item": "minecraft:mud_brick_stairs",
+    "30px": "30px/Mud_Brick_Stairs.png",
+    "60px": "60px/Mud_Brick_Stairs.png"
+  },
+  {
+    "item": "minecraft:mud_brick_wall",
+    "30px": "30px/Mud_Brick_Wall.png",
+    "60px": "60px/Mud_Brick_Wall.png"
+  },
+  {
+    "item": "minecraft:mushroom_stem",
+    "30px": "30px/Mushroom_Stem.png",
+    "60px": "60px/Mushroom_Stem.png"
+  },
+  {
+    "item": "minecraft:mycelium",
+    "30px": "30px/Mycelium.png",
+    "60px": "60px/Mycelium.png"
+  },
+  {
+    "item": "minecraft:netherrack",
+    "30px": "30px/Netherrack.png",
+    "60px": "60px/Netherrack.png"
+  },
+  {
+    "item": "minecraft:nether_bricks",
+    "30px": "30px/Nether_Bricks.png",
+    "60px": "60px/Nether_Bricks.png"
+  },
+  {
+    "item": "minecraft:nether_brick_fence",
+    "30px": "30px/Nether_Brick_Fence.png",
+    "60px": "60px/Nether_Brick_Fence.png"
+  },
+  {
+    "item": "minecraft:nether_brick_slab",
+    "30px": "30px/Nether_Brick_Slab.png",
+    "60px": "60px/Nether_Brick_Slab.png"
+  },
+  {
+    "item": "minecraft:nether_brick_stairs",
+    "30px": "30px/Nether_Brick_Stairs.png",
+    "60px": "60px/Nether_Brick_Stairs.png"
+  },
+  {
+    "item": "minecraft:nether_brick_wall",
+    "30px": "30px/Nether_Brick_Wall.png",
+    "60px": "60px/Nether_Brick_Wall.png"
+  },
+  {
+    "item": "minecraft:nether_gold_ore",
+    "30px": "30px/Nether_Gold_Ore.png",
+    "60px": "60px/Nether_Gold_Ore.png"
+  },
+  {
+    "item": "minecraft:nether_quartz_ore",
+    "30px": "30px/Nether_Quartz_Ore.png",
+    "60px": "60px/Nether_Quartz_Ore.png"
+  },
+  {
+    "item": "minecraft:nether_sprouts",
+    "30px": "30px/Nether_Sprouts.png",
+    "60px": "60px/Nether_Sprouts.png"
+  },
+  {
+    "item": "minecraft:nether_wart",
+    "30px": "30px/Nether_Wart.png",
+    "60px": "60px/Nether_Wart.png"
+  },
+  {
+    "item": "minecraft:nether_wart_block",
+    "30px": "30px/Nether_Wart_Block.png",
+    "60px": "60px/Nether_Wart_Block.png"
+  },
+  {
+    "item": "minecraft:note_block",
+    "30px": "30px/Note_Block.png",
+    "60px": "60px/Note_Block.png"
+  },
+  {
+    "item": "minecraft:oak_button",
+    "30px": "30px/Oak_Button.png",
+    "60px": "60px/Oak_Button.png"
+  },
+  {
+    "item": "minecraft:oak_door",
+    "30px": "30px/Oak_Door.png",
+    "60px": "60px/Oak_Door.png"
+  },
+  {
+    "item": "minecraft:oak_fence",
+    "30px": "30px/Oak_Fence.png",
+    "60px": "60px/Oak_Fence.png"
+  },
+  {
+    "item": "minecraft:oak_fence_gate",
+    "30px": "30px/Oak_Fence_Gate.png",
+    "60px": "60px/Oak_Fence_Gate.png"
+  },
+  {
+    "item": "minecraft:oak_hanging_sign",
+    "30px": "30px/Oak_Hanging_Sign.png",
+    "60px": "60px/Oak_Hanging_Sign.png"
+  },
+  {
+    "item": "minecraft:oak_leaves",
+    "30px": "30px/Oak_Leaves.png",
+    "60px": "60px/Oak_Leaves.png"
+  },
+  {
+    "item": "minecraft:oak_log",
+    "30px": "30px/Oak_Log.png",
+    "60px": "60px/Oak_Log.png"
+  },
+  {
+    "item": "minecraft:oak_planks",
+    "30px": "30px/Oak_Planks.png",
+    "60px": "60px/Oak_Planks.png"
+  },
+  {
+    "item": "minecraft:oak_pressure_plate",
+    "30px": "30px/Oak_Pressure_Plate.png",
+    "60px": "60px/Oak_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:oak_sign",
+    "30px": "30px/Oak_Sign.png",
+    "60px": "60px/Oak_Sign.png"
+  },
+  {
+    "item": "minecraft:oak_slab",
+    "30px": "30px/Oak_Slab.png",
+    "60px": "60px/Oak_Slab.png"
+  },
+  {
+    "item": "minecraft:oak_stairs",
+    "30px": "30px/Oak_Stairs.png",
+    "60px": "60px/Oak_Stairs.png"
+  },
+  {
+    "item": "minecraft:oak_trapdoor",
+    "30px": "30px/Oak_Trapdoor.png",
+    "60px": "60px/Oak_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:oak_wood",
+    "30px": "30px/Oak_Wood.png",
+    "60px": "60px/Oak_Wood.png"
+  },
+  {
+    "item": "minecraft:observer",
+    "30px": "30px/Observer.png",
+    "60px": "60px/Observer.png"
+  },
+  {
+    "item": "minecraft:obsidian",
+    "30px": "30px/Obsidian.png",
+    "60px": "60px/Obsidian.png"
+  },
+  {
+    "item": "minecraft:ochre_froglight",
+    "30px": "30px/Ochre_Froglight.png",
+    "60px": "60px/Ochre_Froglight.png"
+  },
+  {
+    "item": "minecraft:open_eyeblossom",
+    "30px": "30px/Open_Eyeblossom.png",
+    "60px": "60px/Open_Eyeblossom.png"
+  },
+  {
+    "item": "minecraft:orange_bed",
+    "30px": "30px/Orange_Bed.png",
+    "60px": "60px/Orange_Bed.png"
+  },
+  {
+    "item": "minecraft:orange_candle",
+    "30px": "30px/Orange_Candle.png",
+    "60px": "60px/Orange_Candle.png"
+  },
+  {
+    "item": "minecraft:orange_carpet",
+    "30px": "30px/Orange_Carpet.png",
+    "60px": "60px/Orange_Carpet.png"
+  },
+  {
+    "item": "minecraft:orange_concrete",
+    "30px": "30px/Orange_Concrete.png",
+    "60px": "60px/Orange_Concrete.png"
+  },
+  {
+    "item": "minecraft:orange_concrete_powder",
+    "30px": "30px/Orange_Concrete_Powder.png",
+    "60px": "60px/Orange_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:orange_glazed_terracotta",
+    "30px": "30px/Orange_Glazed_Terracotta.png",
+    "60px": "60px/Orange_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:orange_shulker_box",
+    "30px": "30px/Orange_Shulker_Box.png",
+    "60px": "60px/Orange_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:orange_stained_glass",
+    "30px": "30px/Orange_Stained_Glass.png",
+    "60px": "60px/Orange_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:orange_stained_glass_pane",
+    "30px": "30px/Orange_Stained_Glass_Pane.png",
+    "60px": "60px/Orange_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:orange_terracotta",
+    "30px": "30px/Orange_Terracotta.png",
+    "60px": "60px/Orange_Terracotta.png"
+  },
+  {
+    "item": "minecraft:orange_tulip",
+    "30px": "30px/Orange_Tulip.png",
+    "60px": "60px/Orange_Tulip.png"
+  },
+  {
+    "item": "minecraft:orange_wool",
+    "30px": "30px/Orange_Wool.png",
+    "60px": "60px/Orange_Wool.png"
+  },
+  {
+    "item": "minecraft:oxeye_daisy",
+    "30px": "30px/Oxeye_Daisy.png",
+    "60px": "60px/Oxeye_Daisy.png"
+  },
+  {
+    "item": "minecraft:oxidized_chiseled_copper",
+    "30px": "30px/Oxidized_Chiseled_Copper.png",
+    "60px": "60px/Oxidized_Chiseled_Copper.png"
+  },
+  {
+    "item": "minecraft:oxidized_copper_bulb",
+    "30px": "30px/Oxidized_Copper_Bulb.png",
+    "60px": "60px/Oxidized_Copper_Bulb.png"
+  },
+  {
+    "item": "minecraft:oxidized_copper_door",
+    "30px": "30px/Oxidized_Copper_Door.png",
+    "60px": "60px/Oxidized_Copper_Door.png"
+  },
+  {
+    "item": "minecraft:oxidized_copper_grate",
+    "30px": "30px/Oxidized_Copper_Grate.png",
+    "60px": "60px/Oxidized_Copper_Grate.png"
+  },
+  {
+    "item": "minecraft:oxidized_copper_trapdoor",
+    "30px": "30px/Oxidized_Copper_Trapdoor.png",
+    "60px": "60px/Oxidized_Copper_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:oxidized_cut_copper",
+    "30px": "30px/Oxidized_Cut_Copper.png",
+    "60px": "60px/Oxidized_Cut_Copper.png"
+  },
+  {
+    "item": "minecraft:oxidized_cut_copper_slab",
+    "30px": "30px/Oxidized_Cut_Copper_Slab.png",
+    "60px": "60px/Oxidized_Cut_Copper_Slab.png"
+  },
+  {
+    "item": "minecraft:oxidized_cut_copper_stairs",
+    "30px": "30px/Oxidized_Cut_Copper_Stairs.png",
+    "60px": "60px/Oxidized_Cut_Copper_Stairs.png"
+  },
+  {
+    "item": "minecraft:packed_ice",
+    "30px": "30px/Packed_Ice.png",
+    "60px": "60px/Packed_Ice.png"
+  },
+  {
+    "item": "minecraft:packed_mud",
+    "30px": "30px/Packed_Mud.png",
+    "60px": "60px/Packed_Mud.png"
+  },
+  {
+    "item": "minecraft:pale_hanging_moss",
+    "30px": "30px/Pale_Hanging_Moss.png",
+    "60px": "60px/Pale_Hanging_Moss.png"
+  },
+  {
+    "item": "minecraft:pale_moss_block",
+    "30px": "30px/Pale_Moss_Block.png",
+    "60px": "60px/Pale_Moss_Block.png"
+  },
+  {
+    "item": "minecraft:pale_moss_carpet",
+    "30px": "30px/Pale_Moss_Carpet.png",
+    "60px": "60px/Pale_Moss_Carpet.png"
+  },
+  {
+    "item": "minecraft:pale_oak_button",
+    "30px": "30px/Pale_Oak_Button.png",
+    "60px": "60px/Pale_Oak_Button.png"
+  },
+  {
+    "item": "minecraft:pale_oak_door",
+    "30px": "30px/Pale_Oak_Door.png",
+    "60px": "60px/Pale_Oak_Door.png"
+  },
+  {
+    "item": "minecraft:pale_oak_fence",
+    "30px": "30px/Pale_Oak_Fence.png",
+    "60px": "60px/Pale_Oak_Fence.png"
+  },
+  {
+    "item": "minecraft:pale_oak_fence_gate",
+    "30px": "30px/Pale_Oak_Fence_Gate.png",
+    "60px": "60px/Pale_Oak_Fence_Gate.png"
+  },
+  {
+    "item": "minecraft:pale_oak_hanging_sign",
+    "30px": "30px/Pale_Oak_Hanging_Sign.png",
+    "60px": "60px/Pale_Oak_Hanging_Sign.png"
+  },
+  {
+    "item": "minecraft:pale_oak_leaves",
+    "30px": "30px/Pale_Oak_Leaves.png",
+    "60px": "60px/Pale_Oak_Leaves.png"
+  },
+  {
+    "item": "minecraft:pale_oak_log",
+    "30px": "30px/Pale_Oak_Log.png",
+    "60px": "60px/Pale_Oak_Log.png"
+  },
+  {
+    "item": "minecraft:pale_oak_planks",
+    "30px": "30px/Pale_Oak_Planks.png",
+    "60px": "60px/Pale_Oak_Planks.png"
+  },
+  {
+    "item": "minecraft:pale_oak_pressure_plate",
+    "30px": "30px/Pale_Oak_Pressure_Plate.png",
+    "60px": "60px/Pale_Oak_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:pale_oak_sapling",
+    "30px": "30px/Pale_Oak_Sapling.png",
+    "60px": "60px/Pale_Oak_Sapling.png"
+  },
+  {
+    "item": "minecraft:pale_oak_sign",
+    "30px": "30px/Pale_Oak_Sign.png",
+    "60px": "60px/Pale_Oak_Sign.png"
+  },
+  {
+    "item": "minecraft:pale_oak_slab",
+    "30px": "30px/Pale_Oak_Slab.png",
+    "60px": "60px/Pale_Oak_Slab.png"
+  },
+  {
+    "item": "minecraft:pale_oak_stairs",
+    "30px": "30px/Pale_Oak_Stairs.png",
+    "60px": "60px/Pale_Oak_Stairs.png"
+  },
+  {
+    "item": "minecraft:pale_oak_trapdoor",
+    "30px": "30px/Pale_Oak_Trapdoor.png",
+    "60px": "60px/Pale_Oak_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:pale_oak_wood",
+    "30px": "30px/Pale_Oak_Wood.png",
+    "60px": "60px/Pale_Oak_Wood.png"
+  },
+  {
+    "item": "minecraft:pearlescent_froglight",
+    "30px": "30px/Pearlescent_Froglight.png",
+    "60px": "60px/Pearlescent_Froglight.png"
+  },
+  {
+    "item": "minecraft:peony",
+    "30px": "30px/Peony.png",
+    "60px": "60px/Peony.png"
+  },
+  {
+    "item": "minecraft:piglin_head",
+    "30px": "30px/Piglin_Head.png",
+    "60px": "60px/Piglin_Head.png"
+  },
+  {
+    "item": "minecraft:pink_bed",
+    "30px": "30px/Pink_Bed.png",
+    "60px": "60px/Pink_Bed.png"
+  },
+  {
+    "item": "minecraft:pink_candle",
+    "30px": "30px/Pink_Candle.png",
+    "60px": "60px/Pink_Candle.png"
+  },
+  {
+    "item": "minecraft:pink_carpet",
+    "30px": "30px/Pink_Carpet.png",
+    "60px": "60px/Pink_Carpet.png"
+  },
+  {
+    "item": "minecraft:pink_concrete",
+    "30px": "30px/Pink_Concrete.png",
+    "60px": "60px/Pink_Concrete.png"
+  },
+  {
+    "item": "minecraft:pink_concrete_powder",
+    "30px": "30px/Pink_Concrete_Powder.png",
+    "60px": "60px/Pink_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:pink_glazed_terracotta",
+    "30px": "30px/Pink_Glazed_Terracotta.png",
+    "60px": "60px/Pink_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:pink_shulker_box",
+    "30px": "30px/Pink_Shulker_Box.png",
+    "60px": "60px/Pink_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:pink_stained_glass",
+    "30px": "30px/Pink_Stained_Glass.png",
+    "60px": "60px/Pink_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:pink_stained_glass_pane",
+    "30px": "30px/Pink_Stained_Glass_Pane.png",
+    "60px": "60px/Pink_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:pink_terracotta",
+    "30px": "30px/Pink_Terracotta.png",
+    "60px": "60px/Pink_Terracotta.png"
+  },
+  {
+    "item": "minecraft:pink_tulip",
+    "30px": "30px/Pink_Tulip.png",
+    "60px": "60px/Pink_Tulip.png"
+  },
+  {
+    "item": "minecraft:pink_wool",
+    "30px": "30px/Pink_Wool.png",
+    "60px": "60px/Pink_Wool.png"
+  },
+  {
+    "item": "minecraft:piston",
+    "30px": "30px/Piston.png",
+    "60px": "60px/Piston.png"
+  },
+  {
+    "item": "minecraft:piston_head",
+    "30px": "30px/Piston_Head.png",
+    "60px": "60px/Piston_Head.png"
+  },
+  {
+    "item": "minecraft:pitcher_crop",
+    "30px": "30px/Pitcher_Crop.png",
+    "60px": "60px/Pitcher_Crop.png"
+  },
+  {
+    "item": "minecraft:pitcher_plant",
+    "30px": "30px/Pitcher_Plant.png",
+    "60px": "60px/Pitcher_Plant.png"
+  },
+  {
+    "item": "minecraft:player_head",
+    "30px": "30px/Player_Head.png",
+    "60px": "60px/Player_Head.png"
+  },
+  {
+    "item": "minecraft:podzol",
+    "30px": "30px/Podzol.png",
+    "60px": "60px/Podzol.png"
+  },
+  {
+    "item": "minecraft:polished_andesite",
+    "30px": "30px/Polished_Andesite.png",
+    "60px": "60px/Polished_Andesite.png"
+  },
+  {
+    "item": "minecraft:polished_andesite_slab",
+    "30px": "30px/Polished_Andesite_Slab.png",
+    "60px": "60px/Polished_Andesite_Slab.png"
+  },
+  {
+    "item": "minecraft:polished_andesite_stairs",
+    "30px": "30px/Polished_Andesite_Stairs.png",
+    "60px": "60px/Polished_Andesite_Stairs.png"
+  },
+  {
+    "item": "minecraft:polished_basalt",
+    "30px": "30px/Polished_Basalt.png",
+    "60px": "60px/Polished_Basalt.png"
+  },
+  {
+    "item": "minecraft:polished_blackstone",
+    "30px": "30px/Polished_Blackstone.png",
+    "60px": "60px/Polished_Blackstone.png"
+  },
+  {
+    "item": "minecraft:polished_blackstone_bricks",
+    "30px": "30px/Polished_Blackstone_Bricks.png",
+    "60px": "60px/Polished_Blackstone_Bricks.png"
+  },
+  {
+    "item": "minecraft:polished_blackstone_brick_slab",
+    "30px": "30px/Polished_Blackstone_Brick_Slab.png",
+    "60px": "60px/Polished_Blackstone_Brick_Slab.png"
+  },
+  {
+    "item": "minecraft:polished_blackstone_brick_stairs",
+    "30px": "30px/Polished_Blackstone_Brick_Stairs.png",
+    "60px": "60px/Polished_Blackstone_Brick_Stairs.png"
+  },
+  {
+    "item": "minecraft:polished_blackstone_brick_wall",
+    "30px": "30px/Polished_Blackstone_Brick_Wall.png",
+    "60px": "60px/Polished_Blackstone_Brick_Wall.png"
+  },
+  {
+    "item": "minecraft:polished_blackstone_button",
+    "30px": "30px/Polished_Blackstone_Button.png",
+    "60px": "60px/Polished_Blackstone_Button.png"
+  },
+  {
+    "item": "minecraft:polished_blackstone_pressure_plate",
+    "30px": "30px/Polished_Blackstone_Pressure_Plate.png",
+    "60px": "60px/Polished_Blackstone_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:polished_blackstone_slab",
+    "30px": "30px/Polished_Blackstone_Slab.png",
+    "60px": "60px/Polished_Blackstone_Slab.png"
+  },
+  {
+    "item": "minecraft:polished_blackstone_stairs",
+    "30px": "30px/Polished_Blackstone_Stairs.png",
+    "60px": "60px/Polished_Blackstone_Stairs.png"
+  },
+  {
+    "item": "minecraft:polished_blackstone_wall",
+    "30px": "30px/Polished_Blackstone_Wall.png",
+    "60px": "60px/Polished_Blackstone_Wall.png"
+  },
+  {
+    "item": "minecraft:polished_deepslate",
+    "30px": "30px/Polished_Deepslate.png",
+    "60px": "60px/Polished_Deepslate.png"
+  },
+  {
+    "item": "minecraft:polished_deepslate_slab",
+    "30px": "30px/Polished_Deepslate_Slab.png",
+    "60px": "60px/Polished_Deepslate_Slab.png"
+  },
+  {
+    "item": "minecraft:polished_deepslate_stairs",
+    "30px": "30px/Polished_Deepslate_Stairs.png",
+    "60px": "60px/Polished_Deepslate_Stairs.png"
+  },
+  {
+    "item": "minecraft:polished_deepslate_wall",
+    "30px": "30px/Polished_Deepslate_Wall.png",
+    "60px": "60px/Polished_Deepslate_Wall.png"
+  },
+  {
+    "item": "minecraft:polished_diorite",
+    "30px": "30px/Polished_Diorite.png",
+    "60px": "60px/Polished_Diorite.png"
+  },
+  {
+    "item": "minecraft:polished_diorite_slab",
+    "30px": "30px/Polished_Diorite_Slab.png",
+    "60px": "60px/Polished_Diorite_Slab.png"
+  },
+  {
+    "item": "minecraft:polished_diorite_stairs",
+    "30px": "30px/Polished_Diorite_Stairs.png",
+    "60px": "60px/Polished_Diorite_Stairs.png"
+  },
+  {
+    "item": "minecraft:polished_granite",
+    "30px": "30px/Polished_Granite.png",
+    "60px": "60px/Polished_Granite.png"
+  },
+  {
+    "item": "minecraft:polished_granite_slab",
+    "30px": "30px/Polished_Granite_Slab.png",
+    "60px": "60px/Polished_Granite_Slab.png"
+  },
+  {
+    "item": "minecraft:polished_granite_stairs",
+    "30px": "30px/Polished_Granite_Stairs.png",
+    "60px": "60px/Polished_Granite_Stairs.png"
+  },
+  {
+    "item": "minecraft:polished_tuff",
+    "30px": "30px/Polished_Tuff.png",
+    "60px": "60px/Polished_Tuff.png"
+  },
+  {
+    "item": "minecraft:polished_tuff_slab",
+    "30px": "30px/Polished_Tuff_Slab.png",
+    "60px": "60px/Polished_Tuff_Slab.png"
+  },
+  {
+    "item": "minecraft:polished_tuff_stairs",
+    "30px": "30px/Polished_Tuff_Stairs.png",
+    "60px": "60px/Polished_Tuff_Stairs.png"
+  },
+  {
+    "item": "minecraft:polished_tuff_wall",
+    "30px": "30px/Polished_Tuff_Wall.png",
+    "60px": "60px/Polished_Tuff_Wall.png"
+  },
+  {
+    "item": "minecraft:poppy",
+    "30px": "30px/Poppy.png",
+    "60px": "60px/Poppy.png"
+  },
+  {
+    "item": "minecraft:potatoes",
+    "30px": "30px/Potatoes.png",
+    "60px": "60px/Potatoes.png"
+  },
+  {
+    "item": "minecraft:potted_acacia_sapling",
+    "30px": "30px/Potted_Acacia_Sapling.png",
+    "60px": "60px/Potted_Acacia_Sapling.png"
+  },
+  {
+    "item": "minecraft:potted_allium",
+    "30px": "30px/Potted_Allium.png",
+    "60px": "60px/Potted_Allium.png"
+  },
+  {
+    "item": "minecraft:potted_azalea_bush",
+    "30px": "30px/Potted_Azalea.png",
+    "60px": "60px/Potted_Azalea.png"
+  },
+  {
+    "item": "minecraft:potted_azure_bluet",
+    "30px": "30px/Potted_Azure_Bluet.png",
+    "60px": "60px/Potted_Azure_Bluet.png"
+  },
+  {
+    "item": "minecraft:potted_bamboo",
+    "30px": "30px/Potted_Bamboo.png",
+    "60px": "60px/Potted_Bamboo.png"
+  },
+  {
+    "item": "minecraft:potted_birch_sapling",
+    "30px": "30px/Potted_Birch_Sapling.png",
+    "60px": "60px/Potted_Birch_Sapling.png"
+  },
+  {
+    "item": "minecraft:potted_blue_orchid",
+    "30px": "30px/Potted_Blue_Orchid.png",
+    "60px": "60px/Potted_Blue_Orchid.png"
+  },
+  {
+    "item": "minecraft:potted_brown_mushroom",
+    "30px": "30px/Potted_Brown_Mushroom.png",
+    "60px": "60px/Potted_Brown_Mushroom.png"
+  },
+  {
+    "item": "minecraft:potted_cactus",
+    "30px": "30px/Potted_Cactus.png",
+    "60px": "60px/Potted_Cactus.png"
+  },
+  {
+    "item": "minecraft:potted_cherry_sapling",
+    "30px": "30px/Potted_Cherry_Sapling.png",
+    "60px": "60px/Potted_Cherry_Sapling.png"
+  },
+  {
+    "item": "minecraft:potted_closed_eyeblossom",
+    "30px": "30px/Potted_Closed_Eyeblossom.png",
+    "60px": "60px/Potted_Closed_Eyeblossom.png"
+  },
+  {
+    "item": "minecraft:potted_cornflower",
+    "30px": "30px/Potted_Cornflower.png",
+    "60px": "60px/Potted_Cornflower.png"
+  },
+  {
+    "item": "minecraft:potted_crimson_fungus",
+    "30px": "30px/Potted_Crimson_Fungus.png",
+    "60px": "60px/Potted_Crimson_Fungus.png"
+  },
+  {
+    "item": "minecraft:potted_crimson_roots",
+    "30px": "30px/Potted_Crimson_Roots.png",
+    "60px": "60px/Potted_Crimson_Roots.png"
+  },
+  {
+    "item": "minecraft:potted_dandelion",
+    "30px": "30px/Potted_Dandelion.png",
+    "60px": "60px/Potted_Dandelion.png"
+  },
+  {
+    "item": "minecraft:potted_dark_oak_sapling",
+    "30px": "30px/Potted_Dark_Oak_Sapling.png",
+    "60px": "60px/Potted_Dark_Oak_Sapling.png"
+  },
+  {
+    "item": "minecraft:potted_dead_bush",
+    "30px": "30px/Potted_Dead_Bush.png",
+    "60px": "60px/Potted_Dead_Bush.png"
+  },
+  {
+    "item": "minecraft:potted_fern",
+    "30px": "30px/Potted_Fern.png",
+    "60px": "60px/Potted_Fern.png"
+  },
+  {
+    "item": "minecraft:potted_flowering_azalea_bush",
+    "30px": "30px/Potted_Flowering_Azalea.png",
+    "60px": "60px/Potted_Flowering_Azalea.png"
+  },
+  {
+    "item": "minecraft:potted_jungle_sapling",
+    "30px": "30px/Potted_Jungle_Sapling.png",
+    "60px": "60px/Potted_Jungle_Sapling.png"
+  },
+  {
+    "item": "minecraft:potted_lily_of_the_valley",
+    "30px": "30px/Potted_Lily_of_the_Valley.png",
+    "60px": "60px/Potted_Lily_of_the_Valley.png"
+  },
+  {
+    "item": "minecraft:potted_mangrove_propagule",
+    "30px": "30px/Potted_Mangrove_Propagule.png",
+    "60px": "60px/Potted_Mangrove_Propagule.png"
+  },
+  {
+    "item": "minecraft:potted_oak_sapling",
+    "30px": "30px/Potted_Oak_Sapling.png",
+    "60px": "60px/Potted_Oak_Sapling.png"
+  },
+  {
+    "item": "minecraft:potted_open_eyeblossom",
+    "30px": "30px/Potted_Open_Eyeblossom.png",
+    "60px": "60px/Potted_Open_Eyeblossom.png"
+  },
+  {
+    "item": "minecraft:potted_orange_tulip",
+    "30px": "30px/Potted_Orange_Tulip.png",
+    "60px": "60px/Potted_Orange_Tulip.png"
+  },
+  {
+    "item": "minecraft:potted_oxeye_daisy",
+    "30px": "30px/Potted_Oxeye_Daisy.png",
+    "60px": "60px/Potted_Oxeye_Daisy.png"
+  },
+  {
+    "item": "minecraft:potted_pale_oak_sapling",
+    "30px": "30px/Potted_Pale_Oak_Sapling.png",
+    "60px": "60px/Potted_Pale_Oak_Sapling.png"
+  },
+  {
+    "item": "minecraft:potted_pink_tulip",
+    "30px": "30px/Potted_Pink_Tulip.png",
+    "60px": "60px/Potted_Pink_Tulip.png"
+  },
+  {
+    "item": "minecraft:potted_poppy",
+    "30px": "30px/Potted_Poppy.png",
+    "60px": "60px/Potted_Poppy.png"
+  },
+  {
+    "item": "minecraft:potted_red_mushroom",
+    "30px": "30px/Potted_Red_Mushroom.png",
+    "60px": "60px/Potted_Red_Mushroom.png"
+  },
+  {
+    "item": "minecraft:potted_red_tulip",
+    "30px": "30px/Potted_Red_Tulip.png",
+    "60px": "60px/Potted_Red_Tulip.png"
+  },
+  {
+    "item": "minecraft:potted_spruce_sapling",
+    "30px": "30px/Potted_Spruce_Sapling.png",
+    "60px": "60px/Potted_Spruce_Sapling.png"
+  },
+  {
+    "item": "minecraft:potted_torchflower",
+    "30px": "30px/Potted_Torchflower.png",
+    "60px": "60px/Potted_Torchflower.png"
+  },
+  {
+    "item": "minecraft:potted_warped_fungus",
+    "30px": "30px/Potted_Warped_Fungus.png",
+    "60px": "60px/Potted_Warped_Fungus.png"
+  },
+  {
+    "item": "minecraft:potted_warped_roots",
+    "30px": "30px/Potted_Warped_Roots.png",
+    "60px": "60px/Potted_Warped_Roots.png"
+  },
+  {
+    "item": "minecraft:potted_white_tulip",
+    "30px": "30px/Potted_White_Tulip.png",
+    "60px": "60px/Potted_White_Tulip.png"
+  },
+  {
+    "item": "minecraft:potted_wither_rose",
+    "30px": "30px/Potted_Wither_Rose.png",
+    "60px": "60px/Potted_Wither_Rose.png"
+  },
+  {
+    "item": "minecraft:powder_snow_cauldron",
+    "30px": "30px/Powder_Snow_Cauldron.png",
+    "60px": "60px/Powder_Snow_Cauldron.png"
+  },
+  {
+    "item": "minecraft:powered_rail",
+    "30px": "30px/Powered_Rail.png",
+    "60px": "60px/Powered_Rail.png"
+  },
+  {
+    "item": "minecraft:prismarine_bricks",
+    "30px": "30px/Prismarine_Bricks.png",
+    "60px": "60px/Prismarine_Bricks.png"
+  },
+  {
+    "item": "minecraft:prismarine_brick_slab",
+    "30px": "30px/Prismarine_Brick_Slab.png",
+    "60px": "60px/Prismarine_Brick_Slab.png"
+  },
+  {
+    "item": "minecraft:prismarine_brick_stairs",
+    "30px": "30px/Prismarine_Brick_Stairs.png",
+    "60px": "60px/Prismarine_Brick_Stairs.png"
+  },
+  {
+    "item": "minecraft:pumpkin_stem",
+    "30px": "30px/Pumpkin_Stem.png",
+    "60px": "60px/Pumpkin_Stem.png"
+  },
+  {
+    "item": "minecraft:purple_bed",
+    "30px": "30px/Purple_Bed.png",
+    "60px": "60px/Purple_Bed.png"
+  },
+  {
+    "item": "minecraft:purple_candle",
+    "30px": "30px/Purple_Candle.png",
+    "60px": "60px/Purple_Candle.png"
+  },
+  {
+    "item": "minecraft:purple_carpet",
+    "30px": "30px/Purple_Carpet.png",
+    "60px": "60px/Purple_Carpet.png"
+  },
+  {
+    "item": "minecraft:purple_concrete",
+    "30px": "30px/Purple_Concrete.png",
+    "60px": "60px/Purple_Concrete.png"
+  },
+  {
+    "item": "minecraft:purple_concrete_powder",
+    "30px": "30px/Purple_Concrete_Powder.png",
+    "60px": "60px/Purple_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:purple_glazed_terracotta",
+    "30px": "30px/Purple_Glazed_Terracotta.png",
+    "60px": "60px/Purple_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:purple_shulker_box",
+    "30px": "30px/Purple_Shulker_Box.png",
+    "60px": "60px/Purple_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:purple_stained_glass",
+    "30px": "30px/Purple_Stained_Glass.png",
+    "60px": "60px/Purple_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:purple_stained_glass_pane",
+    "30px": "30px/Purple_Stained_Glass_Pane.png",
+    "60px": "60px/Purple_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:purple_terracotta",
+    "30px": "30px/Purple_Terracotta.png",
+    "60px": "60px/Purple_Terracotta.png"
+  },
+  {
+    "item": "minecraft:purple_wool",
+    "30px": "30px/Purple_Wool.png",
+    "60px": "60px/Purple_Wool.png"
+  },
+  {
+    "item": "minecraft:purpur_block",
+    "30px": "30px/Purpur_Block.png",
+    "60px": "60px/Purpur_Block.png"
+  },
+  {
+    "item": "minecraft:purpur_pillar",
+    "30px": "30px/Purpur_Pillar.png",
+    "60px": "60px/Purpur_Pillar.png"
+  },
+  {
+    "item": "minecraft:purpur_slab",
+    "30px": "30px/Purpur_Slab.png",
+    "60px": "60px/Purpur_Slab.png"
+  },
+  {
+    "item": "minecraft:purpur_stairs",
+    "30px": "30px/Purpur_Stairs.png",
+    "60px": "60px/Purpur_Stairs.png"
+  },
+  {
+    "item": "minecraft:quartz_bricks",
+    "30px": "30px/Quartz_Bricks.png",
+    "60px": "60px/Quartz_Bricks.png"
+  },
+  {
+    "item": "minecraft:quartz_pillar",
+    "30px": "30px/Quartz_Pillar.png",
+    "60px": "60px/Quartz_Pillar.png"
+  },
+  {
+    "item": "minecraft:quartz_slab",
+    "30px": "30px/Quartz_Slab.png",
+    "60px": "60px/Quartz_Slab.png"
+  },
+  {
+    "item": "minecraft:quartz_stairs",
+    "30px": "30px/Quartz_Stairs.png",
+    "60px": "60px/Quartz_Stairs.png"
+  },
+  {
+    "item": "minecraft:rail",
+    "30px": "30px/Rail.png",
+    "60px": "60px/Rail.png"
+  },
+  {
+    "item": "minecraft:comparator",
+    "30px": "30px/Redstone_Comparator.png",
+    "60px": "60px/Redstone_Comparator.png"
+  },
+  {
+    "item": "minecraft:redstone_lamp",
+    "30px": "30px/Redstone_Lamp.png",
+    "60px": "60px/Redstone_Lamp.png"
+  },
+  {
+    "item": "minecraft:redstone_ore",
+    "30px": "30px/Redstone_Ore.png",
+    "60px": "60px/Redstone_Ore.png"
+  },
+  {
+    "item": "minecraft:repeater",
+    "30px": "30px/Redstone_Repeater.png",
+    "60px": "60px/Redstone_Repeater.png"
+  },
+  {
+    "item": "minecraft:redstone_torch",
+    "30px": "30px/Redstone_Torch.png",
+    "60px": "60px/Redstone_Torch.png"
+  },
+  {
+    "item": "minecraft:red_bed",
+    "30px": "30px/Red_Bed.png",
+    "60px": "60px/Red_Bed.png"
+  },
+  {
+    "item": "minecraft:red_candle",
+    "30px": "30px/Red_Candle.png",
+    "60px": "60px/Red_Candle.png"
+  },
+  {
+    "item": "minecraft:red_carpet",
+    "30px": "30px/Red_Carpet.png",
+    "60px": "60px/Red_Carpet.png"
+  },
+  {
+    "item": "minecraft:red_concrete",
+    "30px": "30px/Red_Concrete.png",
+    "60px": "60px/Red_Concrete.png"
+  },
+  {
+    "item": "minecraft:red_concrete_powder",
+    "30px": "30px/Red_Concrete_Powder.png",
+    "60px": "60px/Red_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:red_glazed_terracotta",
+    "30px": "30px/Red_Glazed_Terracotta.png",
+    "60px": "60px/Red_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:red_mushroom",
+    "30px": "30px/Red_Mushroom.png",
+    "60px": "60px/Red_Mushroom.png"
+  },
+  {
+    "item": "minecraft:red_mushroom_block",
+    "30px": "30px/Red_Mushroom_Block.png",
+    "60px": "60px/Red_Mushroom_Block.png"
+  },
+  {
+    "item": "minecraft:red_nether_bricks",
+    "30px": "30px/Red_Nether_Bricks.png",
+    "60px": "60px/Red_Nether_Bricks.png"
+  },
+  {
+    "item": "minecraft:red_nether_brick_slab",
+    "30px": "30px/Red_Nether_Brick_Slab.png",
+    "60px": "60px/Red_Nether_Brick_Slab.png"
+  },
+  {
+    "item": "minecraft:red_nether_brick_stairs",
+    "30px": "30px/Red_Nether_Brick_Stairs.png",
+    "60px": "60px/Red_Nether_Brick_Stairs.png"
+  },
+  {
+    "item": "minecraft:red_nether_brick_wall",
+    "30px": "30px/Red_Nether_Brick_Wall.png",
+    "60px": "60px/Red_Nether_Brick_Wall.png"
+  },
+  {
+    "item": "minecraft:red_sand",
+    "30px": "30px/Red_Sand.png",
+    "60px": "60px/Red_Sand.png"
+  },
+  {
+    "item": "minecraft:red_sandstone",
+    "30px": "30px/Red_Sandstone.png",
+    "60px": "60px/Red_Sandstone.png"
+  },
+  {
+    "item": "minecraft:red_sandstone_slab",
+    "30px": "30px/Red_Sandstone_Slab.png",
+    "60px": "60px/Red_Sandstone_Slab.png"
+  },
+  {
+    "item": "minecraft:red_sandstone_stairs",
+    "30px": "30px/Red_Sandstone_Stairs.png",
+    "60px": "60px/Red_Sandstone_Stairs.png"
+  },
+  {
+    "item": "minecraft:red_sandstone_wall",
+    "30px": "30px/Red_Sandstone_Wall.png",
+    "60px": "60px/Red_Sandstone_Wall.png"
+  },
+  {
+    "item": "minecraft:red_shulker_box",
+    "30px": "30px/Red_Shulker_Box.png",
+    "60px": "60px/Red_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:red_stained_glass",
+    "30px": "30px/Red_Stained_Glass.png",
+    "60px": "60px/Red_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:red_terracotta",
+    "30px": "30px/Red_Terracotta.png",
+    "60px": "60px/Red_Terracotta.png"
+  },
+  {
+    "item": "minecraft:red_tulip",
+    "30px": "30px/Red_Tulip.png",
+    "60px": "60px/Red_Tulip.png"
+  },
+  {
+    "item": "minecraft:red_wool",
+    "30px": "30px/Red_Wool.png",
+    "60px": "60px/Red_Wool.png"
+  },
+  {
+    "item": "minecraft:reinforced_deepslate",
+    "30px": "30px/Reinforced_Deepslate.png",
+    "60px": "60px/Reinforced_Deepslate.png"
+  },
+  {
+    "item": "minecraft:resin_bricks",
+    "30px": "30px/Resin_Bricks.png",
+    "60px": "60px/Resin_Bricks.png"
+  },
+  {
+    "item": "minecraft:resin_brick_slab",
+    "30px": "30px/Resin_Brick_Slab.png",
+    "60px": "60px/Resin_Brick_Slab.png"
+  },
+  {
+    "item": "minecraft:resin_brick_stairs",
+    "30px": "30px/Resin_Brick_Stairs.png",
+    "60px": "60px/Resin_Brick_Stairs.png"
+  },
+  {
+    "item": "minecraft:resin_brick_wall",
+    "30px": "30px/Resin_Brick_Wall.png",
+    "60px": "60px/Resin_Brick_Wall.png"
+  },
+  {
+    "item": "minecraft:resin_clump",
+    "30px": "30px/Resin_Clump.png",
+    "60px": "60px/Resin_Clump.png"
+  },
+  {
+    "item": "minecraft:respawn_anchor",
+    "30px": "30px/Respawn_Anchor.png",
+    "60px": "60px/Respawn_Anchor.png"
+  },
+  {
+    "item": "minecraft:rooted_dirt",
+    "30px": "30px/Rooted_Dirt.png",
+    "60px": "60px/Rooted_Dirt.png"
+  },
+  {
+    "item": "minecraft:rose_bush",
+    "30px": "30px/Rose_Bush.png",
+    "60px": "60px/Rose_Bush.png"
+  },
+  {
+    "item": "minecraft:sand",
+    "30px": "30px/Sand.png",
+    "60px": "60px/Sand.png"
+  },
+  {
+    "item": "minecraft:sandstone",
+    "30px": "30px/Sandstone.png",
+    "60px": "60px/Sandstone.png"
+  },
+  {
+    "item": "minecraft:sandstone_slab",
+    "30px": "30px/Sandstone_Slab.png",
+    "60px": "60px/Sandstone_Slab.png"
+  },
+  {
+    "item": "minecraft:sandstone_stairs",
+    "30px": "30px/Sandstone_Stairs.png",
+    "60px": "60px/Sandstone_Stairs.png"
+  },
+  {
+    "item": "minecraft:sandstone_wall",
+    "30px": "30px/Sandstone_Wall.png",
+    "60px": "60px/Sandstone_Wall.png"
+  },
+  {
+    "item": "minecraft:sculk_catalyst",
+    "30px": "30px/Sculk_Catalyst.png",
+    "60px": "60px/Sculk_Catalyst.png"
+  },
+  {
+    "item": "minecraft:sea_pickle",
+    "30px": "30px/Sea_Pickle.png",
+    "60px": "60px/Sea_Pickle.png"
+  },
+  {
+    "item": "minecraft:short_dry_grass",
+    "30px": "30px/Short_Dry_Grass.png",
+    "60px": "60px/Short_Dry_Grass.png"
+  },
+  {
+    "item": "minecraft:short_grass",
+    "30px": "30px/Short_Grass.png",
+    "60px": "60px/Short_Grass.png"
+  },
+  {
+    "item": "minecraft:shroomlight",
+    "30px": "30px/Shroomlight.png",
+    "60px": "60px/Shroomlight.png"
+  },
+  {
+    "item": "minecraft:shulker_box",
+    "30px": "30px/Shulker_Box.png",
+    "60px": "60px/Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:skeleton_skull",
+    "30px": "30px/Skeleton_Skull.png",
+    "60px": "60px/Skeleton_Skull.png"
+  },
+  {
+    "item": "minecraft:slime_block",
+    "30px": "30px/Slime_Block.png",
+    "60px": "60px/Slime_Block.png"
+  },
+  {
+    "item": "minecraft:small_amethyst_bud",
+    "30px": "30px/Small_Amethyst_Bud.png",
+    "60px": "60px/Small_Amethyst_Bud.png"
+  },
+  {
+    "item": "minecraft:small_dripleaf",
+    "30px": "30px/Small_Dripleaf.png",
+    "60px": "60px/Small_Dripleaf.png"
+  },
+  {
+    "item": "minecraft:smithing_table",
+    "30px": "30px/Smithing_Table.png",
+    "60px": "60px/Smithing_Table.png"
+  },
+  {
+    "item": "minecraft:smoker",
+    "30px": "30px/Smoker.png",
+    "60px": "60px/Smoker.png"
+  },
+  {
+    "item": "minecraft:smooth_basalt",
+    "30px": "30px/Smooth_Basalt.png",
+    "60px": "60px/Smooth_Basalt.png"
+  },
+  {
+    "item": "minecraft:smooth_quartz",
+    "30px": "30px/Smooth_Quartz_Block.png",
+    "60px": "60px/Smooth_Quartz_Block.png"
+  },
+  {
+    "item": "minecraft:smooth_quartz_slab",
+    "30px": "30px/Smooth_Quartz_Slab.png",
+    "60px": "60px/Smooth_Quartz_Slab.png"
+  },
+  {
+    "item": "minecraft:smooth_quartz_stairs",
+    "30px": "30px/Smooth_Quartz_Stairs.png",
+    "60px": "60px/Smooth_Quartz_Stairs.png"
+  },
+  {
+    "item": "minecraft:smooth_red_sandstone",
+    "30px": "30px/Smooth_Red_Sandstone.png",
+    "60px": "60px/Smooth_Red_Sandstone.png"
+  },
+  {
+    "item": "minecraft:smooth_red_sandstone_slab",
+    "30px": "30px/Smooth_Red_Sandstone_Slab.png",
+    "60px": "60px/Smooth_Red_Sandstone_Slab.png"
+  },
+  {
+    "item": "minecraft:smooth_red_sandstone_stairs",
+    "30px": "30px/Smooth_Red_Sandstone_Stairs.png",
+    "60px": "60px/Smooth_Red_Sandstone_Stairs.png"
+  },
+  {
+    "item": "minecraft:smooth_sandstone",
+    "30px": "30px/Smooth_Sandstone.png",
+    "60px": "60px/Smooth_Sandstone.png"
+  },
+  {
+    "item": "minecraft:smooth_sandstone_slab",
+    "30px": "30px/Smooth_Sandstone_Slab.png",
+    "60px": "60px/Smooth_Sandstone_Slab.png"
+  },
+  {
+    "item": "minecraft:smooth_sandstone_stairs",
+    "30px": "30px/Smooth_Sandstone_Stairs.png",
+    "60px": "60px/Smooth_Sandstone_Stairs.png"
+  },
+  {
+    "item": "minecraft:smooth_stone",
+    "30px": "30px/Smooth_Stone.png",
+    "60px": "60px/Smooth_Stone.png"
+  },
+  {
+    "item": "minecraft:smooth_stone_slab",
+    "30px": "30px/Smooth_Stone_Slab.png",
+    "60px": "60px/Smooth_Stone_Slab.png"
+  },
+  {
+    "item": "minecraft:sniffer_egg",
+    "30px": "30px/Sniffer_Egg.png",
+    "60px": "60px/Sniffer_Egg.png"
+  },
+  {
+    "item": "minecraft:snow_block",
+    "30px": "30px/Snow_Block.png",
+    "60px": "60px/Snow_Block.png"
+  },
+  {
+    "item": "minecraft:soul_sand",
+    "30px": "30px/Soul_Sand.png",
+    "60px": "60px/Soul_Sand.png"
+  },
+  {
+    "item": "minecraft:soul_soil",
+    "30px": "30px/Soul_Soil.png",
+    "60px": "60px/Soul_Soil.png"
+  },
+  {
+    "item": "minecraft:soul_torch",
+    "30px": "30px/Soul_Torch.png",
+    "60px": "60px/Soul_Torch.png"
+  },
+  {
+    "item": "minecraft:sponge",
+    "30px": "30px/Sponge.png",
+    "60px": "60px/Sponge.png"
+  },
+  {
+    "item": "minecraft:spore_blossom",
+    "30px": "30px/Spore_Blossom.png",
+    "60px": "60px/Spore_Blossom.png"
+  },
+  {
+    "item": "minecraft:spruce_button",
+    "30px": "30px/Spruce_Button.png",
+    "60px": "60px/Spruce_Button.png"
+  },
+  {
+    "item": "minecraft:spruce_door",
+    "30px": "30px/Spruce_Door.png",
+    "60px": "60px/Spruce_Door.png"
+  },
+  {
+    "item": "minecraft:spruce_fence",
+    "30px": "30px/Spruce_Fence.png",
+    "60px": "60px/Spruce_Fence.png"
+  },
+  {
+    "item": "minecraft:spruce_fence_gate",
+    "30px": "30px/Spruce_Fence_Gate.png",
+    "60px": "60px/Spruce_Fence_Gate.png"
+  },
+  {
+    "item": "minecraft:spruce_hanging_sign",
+    "30px": "30px/Spruce_Hanging_Sign.png",
+    "60px": "60px/Spruce_Hanging_Sign.png"
+  },
+  {
+    "item": "minecraft:spruce_leaves",
+    "30px": "30px/Spruce_Leaves.png",
+    "60px": "60px/Spruce_Leaves.png"
+  },
+  {
+    "item": "minecraft:spruce_log",
+    "30px": "30px/Spruce_Log.png",
+    "60px": "60px/Spruce_Log.png"
+  },
+  {
+    "item": "minecraft:spruce_planks",
+    "30px": "30px/Spruce_Planks.png",
+    "60px": "60px/Spruce_Planks.png"
+  },
+  {
+    "item": "minecraft:spruce_pressure_plate",
+    "30px": "30px/Spruce_Pressure_Plate.png",
+    "60px": "60px/Spruce_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:spruce_sapling",
+    "30px": "30px/Spruce_Sapling.png",
+    "60px": "60px/Spruce_Sapling.png"
+  },
+  {
+    "item": "minecraft:spruce_sign",
+    "30px": "30px/Spruce_Sign.png",
+    "60px": "60px/Spruce_Sign.png"
+  },
+  {
+    "item": "minecraft:spruce_slab",
+    "30px": "30px/Spruce_Slab.png",
+    "60px": "60px/Spruce_Slab.png"
+  },
+  {
+    "item": "minecraft:spruce_stairs",
+    "30px": "30px/Spruce_Stairs.png",
+    "60px": "60px/Spruce_Stairs.png"
+  },
+  {
+    "item": "minecraft:spruce_trapdoor",
+    "30px": "30px/Spruce_Trapdoor.png",
+    "60px": "60px/Spruce_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:spruce_wood",
+    "30px": "30px/Spruce_Wood.png",
+    "60px": "60px/Spruce_Wood.png"
+  },
+  {
+    "item": "minecraft:sticky_piston",
+    "30px": "30px/Sticky_Piston.png",
+    "60px": "60px/Sticky_Piston.png"
+  },
+  {
+    "item": "minecraft:stone",
+    "30px": "30px/Stone.png",
+    "60px": "60px/Stone.png"
+  },
+  {
+    "item": "minecraft:stone_bricks",
+    "30px": "30px/Stone_Bricks.png",
+    "60px": "60px/Stone_Bricks.png"
+  },
+  {
+    "item": "minecraft:stone_brick_slab",
+    "30px": "30px/Stone_Brick_Slab.png",
+    "60px": "60px/Stone_Brick_Slab.png"
+  },
+  {
+    "item": "minecraft:stone_brick_stairs",
+    "30px": "30px/Stone_Brick_Stairs.png",
+    "60px": "60px/Stone_Brick_Stairs.png"
+  },
+  {
+    "item": "minecraft:stone_brick_wall",
+    "30px": "30px/Stone_Brick_Wall.png",
+    "60px": "60px/Stone_Brick_Wall.png"
+  },
+  {
+    "item": "minecraft:stone_button",
+    "30px": "30px/Stone_Button.png",
+    "60px": "60px/Stone_Button.png"
+  },
+  {
+    "item": "minecraft:stone_pressure_plate",
+    "30px": "30px/Stone_Pressure_Plate.png",
+    "60px": "60px/Stone_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:stone_slab",
+    "30px": "30px/Stone_Slab.png",
+    "60px": "60px/Stone_Slab.png"
+  },
+  {
+    "item": "minecraft:stone_stairs",
+    "30px": "30px/Stone_Stairs.png",
+    "60px": "60px/Stone_Stairs.png"
+  },
+  {
+    "item": "minecraft:stripped_acacia_log",
+    "30px": "30px/Stripped_Acacia_Log.png",
+    "60px": "60px/Stripped_Acacia_Log.png"
+  },
+  {
+    "item": "minecraft:stripped_acacia_wood",
+    "30px": "30px/Stripped_Acacia_Wood.png",
+    "60px": "60px/Stripped_Acacia_Wood.png"
+  },
+  {
+    "item": "minecraft:stripped_birch_log",
+    "30px": "30px/Stripped_Birch_Log.png",
+    "60px": "60px/Stripped_Birch_Log.png"
+  },
+  {
+    "item": "minecraft:stripped_birch_wood",
+    "30px": "30px/Stripped_Birch_Wood.png",
+    "60px": "60px/Stripped_Birch_Wood.png"
+  },
+  {
+    "item": "minecraft:stripped_cherry_log",
+    "30px": "30px/Stripped_Cherry_Log.png",
+    "60px": "60px/Stripped_Cherry_Log.png"
+  },
+  {
+    "item": "minecraft:stripped_cherry_wood",
+    "30px": "30px/Stripped_Cherry_Wood.png",
+    "60px": "60px/Stripped_Cherry_Wood.png"
+  },
+  {
+    "item": "minecraft:stripped_crimson_hyphae",
+    "30px": "30px/Stripped_Crimson_Hyphae.png",
+    "60px": "60px/Stripped_Crimson_Hyphae.png"
+  },
+  {
+    "item": "minecraft:stripped_crimson_stem",
+    "30px": "30px/Stripped_Crimson_Stem.png",
+    "60px": "60px/Stripped_Crimson_Stem.png"
+  },
+  {
+    "item": "minecraft:stripped_dark_oak_log",
+    "30px": "30px/Stripped_Dark_Oak_Log.png",
+    "60px": "60px/Stripped_Dark_Oak_Log.png"
+  },
+  {
+    "item": "minecraft:stripped_dark_oak_wood",
+    "30px": "30px/Stripped_Dark_Oak_Wood.png",
+    "60px": "60px/Stripped_Dark_Oak_Wood.png"
+  },
+  {
+    "item": "minecraft:stripped_jungle_log",
+    "30px": "30px/Stripped_Jungle_Log.png",
+    "60px": "60px/Stripped_Jungle_Log.png"
+  },
+  {
+    "item": "minecraft:stripped_jungle_wood",
+    "30px": "30px/Stripped_Jungle_Wood.png",
+    "60px": "60px/Stripped_Jungle_Wood.png"
+  },
+  {
+    "item": "minecraft:stripped_mangrove_log",
+    "30px": "30px/Stripped_Mangrove_Log.png",
+    "60px": "60px/Stripped_Mangrove_Log.png"
+  },
+  {
+    "item": "minecraft:stripped_mangrove_wood",
+    "30px": "30px/Stripped_Mangrove_Wood.png",
+    "60px": "60px/Stripped_Mangrove_Wood.png"
+  },
+  {
+    "item": "minecraft:stripped_oak_log",
+    "30px": "30px/Stripped_Oak_Log.png",
+    "60px": "60px/Stripped_Oak_Log.png"
+  },
+  {
+    "item": "minecraft:stripped_oak_wood",
+    "30px": "30px/Stripped_Oak_Wood.png",
+    "60px": "60px/Stripped_Oak_Wood.png"
+  },
+  {
+    "item": "minecraft:stripped_pale_oak_log",
+    "30px": "30px/Stripped_Pale_Oak_Log.png",
+    "60px": "60px/Stripped_Pale_Oak_Log.png"
+  },
+  {
+    "item": "minecraft:stripped_pale_oak_wood",
+    "30px": "30px/Stripped_Pale_Oak_Wood.png",
+    "60px": "60px/Stripped_Pale_Oak_Wood.png"
+  },
+  {
+    "item": "minecraft:stripped_spruce_log",
+    "30px": "30px/Stripped_Spruce_Log.png",
+    "60px": "60px/Stripped_Spruce_Log.png"
+  },
+  {
+    "item": "minecraft:stripped_spruce_wood",
+    "30px": "30px/Stripped_Spruce_Wood.png",
+    "60px": "60px/Stripped_Spruce_Wood.png"
+  },
+  {
+    "item": "minecraft:stripped_warped_hyphae",
+    "30px": "30px/Stripped_Warped_Hyphae.png",
+    "60px": "60px/Stripped_Warped_Hyphae.png"
+  },
+  {
+    "item": "minecraft:stripped_warped_stem",
+    "30px": "30px/Stripped_Warped_Stem.png",
+    "60px": "60px/Stripped_Warped_Stem.png"
+  },
+  {
+    "item": "minecraft:structure_block",
+    "30px": "30px/Structure_Block.png",
+    "60px": "60px/Structure_Block.png"
+  },
+  {
+    "item": "minecraft:structure_void",
+    "30px": "30px/Structure_Void.png",
+    "60px": "60px/Structure_Void.png"
+  },
+  {
+    "item": "minecraft:sugar_cane",
+    "30px": "30px/Sugar_Cane.png",
+    "60px": "60px/Sugar_Cane.png"
+  },
+  {
+    "item": "minecraft:sunflower",
+    "30px": "30px/Sunflower.png",
+    "60px": "60px/Sunflower.png"
+  },
+  {
+    "item": "minecraft:suspicious_gravel",
+    "30px": "30px/Suspicious_Gravel.png",
+    "60px": "60px/Suspicious_Gravel.png"
+  },
+  {
+    "item": "minecraft:suspicious_sand",
+    "30px": "30px/Suspicious_Sand.png",
+    "60px": "60px/Suspicious_Sand.png"
+  },
+  {
+    "item": "minecraft:sweet_berry_bush",
+    "30px": "30px/Sweet_Berry_Bush.png",
+    "60px": "60px/Sweet_Berry_Bush.png"
+  },
+  {
+    "item": "minecraft:tall_dry_grass",
+    "30px": "30px/Tall_Dry_Grass.png",
+    "60px": "60px/Tall_Dry_Grass.png"
+  },
+  {
+    "item": "minecraft:tall_grass",
+    "30px": "30px/Tall_Grass.png",
+    "60px": "60px/Tall_Grass.png"
+  },
+  {
+    "item": "minecraft:target",
+    "30px": "30px/Target.png",
+    "60px": "60px/Target.png"
+  },
+  {
+    "item": "minecraft:terracotta",
+    "30px": "30px/Terracotta.png",
+    "60px": "60px/Terracotta.png"
+  },
+  {
+    "item": "minecraft:test_instance_block",
+    "30px": "30px/Test_Instance_Block.png",
+    "60px": "60px/Test_Instance_Block.png"
+  },
+  {
+    "item": "minecraft:tinted_glass",
+    "30px": "30px/Tinted_Glass.png",
+    "60px": "60px/Tinted_Glass.png"
+  },
+  {
+    "item": "minecraft:tnt",
+    "30px": "30px/TNT.png",
+    "60px": "60px/TNT.png"
+  },
+  {
+    "item": "minecraft:torch",
+    "30px": "30px/Torch.png",
+    "60px": "60px/Torch.png"
+  },
+  {
+    "item": "minecraft:torchflower",
+    "30px": "30px/Torchflower.png",
+    "60px": "60px/Torchflower.png"
+  },
+  {
+    "item": "minecraft:trapped_chest",
+    "30px": "30px/Trapped_Chest.png",
+    "60px": "60px/Trapped_Chest.png"
+  },
+  {
+    "item": "minecraft:trial_spawner",
+    "30px": "30px/Trial_Spawner.png",
+    "60px": "60px/Trial_Spawner.png"
+  },
+  {
+    "item": "minecraft:tripwire",
+    "30px": "30px/Tripwire.png",
+    "60px": "60px/Tripwire.png"
+  },
+  {
+    "item": "minecraft:tripwire_hook",
+    "30px": "30px/Tripwire_Hook.png",
+    "60px": "60px/Tripwire_Hook.png"
+  },
+  {
+    "item": "minecraft:tube_coral",
+    "30px": "30px/Tube_Coral.png",
+    "60px": "60px/Tube_Coral.png"
+  },
+  {
+    "item": "minecraft:tube_coral_block",
+    "30px": "30px/Tube_Coral_Block.png",
+    "60px": "60px/Tube_Coral_Block.png"
+  },
+  {
+    "item": "minecraft:tube_coral_fan",
+    "30px": "30px/Tube_Coral_Fan.png",
+    "60px": "60px/Tube_Coral_Fan.png"
+  },
+  {
+    "item": "minecraft:tube_coral_wall_fan",
+    "30px": "30px/Tube_Coral_Wall_Fan.png",
+    "60px": "60px/Tube_Coral_Wall_Fan.png"
+  },
+  {
+    "item": "minecraft:tuff",
+    "30px": "30px/Tuff.png",
+    "60px": "60px/Tuff.png"
+  },
+  {
+    "item": "minecraft:tuff_bricks",
+    "30px": "30px/Tuff_Bricks.png",
+    "60px": "60px/Tuff_Bricks.png"
+  },
+  {
+    "item": "minecraft:tuff_brick_slab",
+    "30px": "30px/Tuff_Brick_Slab.png",
+    "60px": "60px/Tuff_Brick_Slab.png"
+  },
+  {
+    "item": "minecraft:tuff_brick_stairs",
+    "30px": "30px/Tuff_Brick_Stairs.png",
+    "60px": "60px/Tuff_Brick_Stairs.png"
+  },
+  {
+    "item": "minecraft:tuff_brick_wall",
+    "30px": "30px/Tuff_Brick_Wall.png",
+    "60px": "60px/Tuff_Brick_Wall.png"
+  },
+  {
+    "item": "minecraft:tuff_slab",
+    "30px": "30px/Tuff_Slab.png",
+    "60px": "60px/Tuff_Slab.png"
+  },
+  {
+    "item": "minecraft:tuff_stairs",
+    "30px": "30px/Tuff_Stairs.png",
+    "60px": "60px/Tuff_Stairs.png"
+  },
+  {
+    "item": "minecraft:tuff_wall",
+    "30px": "30px/Tuff_Wall.png",
+    "60px": "60px/Tuff_Wall.png"
+  },
+  {
+    "item": "minecraft:turtle_egg",
+    "30px": "30px/Turtle_Egg.png",
+    "60px": "60px/Turtle_Egg.png"
+  },
+  {
+    "item": "minecraft:twisting_vines",
+    "30px": "30px/Twisting_Vines.png",
+    "60px": "60px/Twisting_Vines.png"
+  },
+  {
+    "item": "minecraft:twisting_vines_plant",
+    "30px": "30px/Twisting_Vines_Plant.png",
+    "60px": "60px/Twisting_Vines_Plant.png"
+  },
+  {
+    "item": "minecraft:vault",
+    "30px": "30px/Vault.png",
+    "60px": "60px/Vault.png"
+  },
+  {
+    "item": "minecraft:verdant_froglight",
+    "30px": "30px/Verdant_Froglight.png",
+    "60px": "60px/Verdant_Froglight.png"
+  },
+  {
+    "item": "minecraft:vine",
+    "30px": "30px/Vines.png",
+    "60px": "60px/Vines.png"
+  },
+  {
+    "item": "minecraft:warped_button",
+    "30px": "30px/Warped_Button.png",
+    "60px": "60px/Warped_Button.png"
+  },
+  {
+    "item": "minecraft:warped_door",
+    "30px": "30px/Warped_Door.png",
+    "60px": "60px/Warped_Door.png"
+  },
+  {
+    "item": "minecraft:warped_fence",
+    "30px": "30px/Warped_Fence.png",
+    "60px": "60px/Warped_Fence.png"
+  },
+  {
+    "item": "minecraft:warped_fence_gate",
+    "30px": "30px/Warped_Fence_Gate.png",
+    "60px": "60px/Warped_Fence_Gate.png"
+  },
+  {
+    "item": "minecraft:warped_fungus",
+    "30px": "30px/Warped_Fungus.png",
+    "60px": "60px/Warped_Fungus.png"
+  },
+  {
+    "item": "minecraft:warped_hanging_sign",
+    "30px": "30px/Warped_Hanging_Sign.png",
+    "60px": "60px/Warped_Hanging_Sign.png"
+  },
+  {
+    "item": "minecraft:warped_hyphae",
+    "30px": "30px/Warped_Hyphae.png",
+    "60px": "60px/Warped_Hyphae.png"
+  },
+  {
+    "item": "minecraft:warped_nylium",
+    "30px": "30px/Warped_Nylium.png",
+    "60px": "60px/Warped_Nylium.png"
+  },
+  {
+    "item": "minecraft:warped_planks",
+    "30px": "30px/Warped_Planks.png",
+    "60px": "60px/Warped_Planks.png"
+  },
+  {
+    "item": "minecraft:warped_pressure_plate",
+    "30px": "30px/Warped_Pressure_Plate.png",
+    "60px": "60px/Warped_Pressure_Plate.png"
+  },
+  {
+    "item": "minecraft:warped_roots",
+    "30px": "30px/Warped_Roots.png",
+    "60px": "60px/Warped_Roots.png"
+  },
+  {
+    "item": "minecraft:warped_sign",
+    "30px": "30px/Warped_Sign.png",
+    "60px": "60px/Warped_Sign.png"
+  },
+  {
+    "item": "minecraft:warped_slab",
+    "30px": "30px/Warped_Slab.png",
+    "60px": "60px/Warped_Slab.png"
+  },
+  {
+    "item": "minecraft:warped_stairs",
+    "30px": "30px/Warped_Stairs.png",
+    "60px": "60px/Warped_Stairs.png"
+  },
+  {
+    "item": "minecraft:warped_stem",
+    "30px": "30px/Warped_Stem.png",
+    "60px": "60px/Warped_Stem.png"
+  },
+  {
+    "item": "minecraft:warped_trapdoor",
+    "30px": "30px/Warped_Trapdoor.png",
+    "60px": "60px/Warped_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:warped_wart_block",
+    "30px": "30px/Warped_Wart_Block.png",
+    "60px": "60px/Warped_Wart_Block.png"
+  },
+  {
+    "item": "minecraft:water",
+    "30px": "30px/Water.png",
+    "60px": "60px/Water.png"
+  },
+  {
+    "item": "minecraft:water_cauldron",
+    "30px": "30px/Water_Cauldron.png",
+    "60px": "60px/Water_Cauldron.png"
+  },
+  {
+    "item": "minecraft:weathered_chiseled_copper",
+    "30px": "30px/Weathered_Chiseled_Copper.png",
+    "60px": "60px/Weathered_Chiseled_Copper.png"
+  },
+  {
+    "item": "minecraft:weathered_copper_bulb",
+    "30px": "30px/Weathered_Copper_Bulb.png",
+    "60px": "60px/Weathered_Copper_Bulb.png"
+  },
+  {
+    "item": "minecraft:weathered_copper_door",
+    "30px": "30px/Weathered_Copper_Door.png",
+    "60px": "60px/Weathered_Copper_Door.png"
+  },
+  {
+    "item": "minecraft:weathered_copper_grate",
+    "30px": "30px/Weathered_Copper_Grate.png",
+    "60px": "60px/Weathered_Copper_Grate.png"
+  },
+  {
+    "item": "minecraft:weathered_copper_trapdoor",
+    "30px": "30px/Weathered_Copper_Trapdoor.png",
+    "60px": "60px/Weathered_Copper_Trapdoor.png"
+  },
+  {
+    "item": "minecraft:weathered_cut_copper",
+    "30px": "30px/Weathered_Cut_Copper.png",
+    "60px": "60px/Weathered_Cut_Copper.png"
+  },
+  {
+    "item": "minecraft:weathered_cut_copper_slab",
+    "30px": "30px/Weathered_Cut_Copper_Slab.png",
+    "60px": "60px/Weathered_Cut_Copper_Slab.png"
+  },
+  {
+    "item": "minecraft:weathered_cut_copper_stairs",
+    "30px": "30px/Weathered_Cut_Copper_Stairs.png",
+    "60px": "60px/Weathered_Cut_Copper_Stairs.png"
+  },
+  {
+    "item": "minecraft:weeping_vines",
+    "30px": "30px/Weeping_Vines.png",
+    "60px": "60px/Weeping_Vines.png"
+  },
+  {
+    "item": "minecraft:weeping_vines_plant",
+    "30px": "30px/Weeping_Vines_Plant.png",
+    "60px": "60px/Weeping_Vines_Plant.png"
+  },
+  {
+    "item": "minecraft:wet_sponge",
+    "30px": "30px/Wet_Sponge.png",
+    "60px": "60px/Wet_Sponge.png"
+  },
+  {
+    "item": "minecraft:white_bed",
+    "30px": "30px/White_Bed.png",
+    "60px": "60px/White_Bed.png"
+  },
+  {
+    "item": "minecraft:white_candle",
+    "30px": "30px/White_Candle.png",
+    "60px": "60px/White_Candle.png"
+  },
+  {
+    "item": "minecraft:white_carpet",
+    "30px": "30px/White_Carpet.png",
+    "60px": "60px/White_Carpet.png"
+  },
+  {
+    "item": "minecraft:white_concrete",
+    "30px": "30px/White_Concrete.png",
+    "60px": "60px/White_Concrete.png"
+  },
+  {
+    "item": "minecraft:white_concrete_powder",
+    "30px": "30px/White_Concrete_Powder.png",
+    "60px": "60px/White_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:white_glazed_terracotta",
+    "30px": "30px/White_Glazed_Terracotta.png",
+    "60px": "60px/White_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:white_shulker_box",
+    "30px": "30px/White_Shulker_Box.png",
+    "60px": "60px/White_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:white_stained_glass",
+    "30px": "30px/White_Stained_Glass.png",
+    "60px": "60px/White_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:white_stained_glass_pane",
+    "30px": "30px/White_Stained_Glass_Pane.png",
+    "60px": "60px/White_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:white_terracotta",
+    "30px": "30px/White_Terracotta.png",
+    "60px": "60px/White_Terracotta.png"
+  },
+  {
+    "item": "minecraft:white_tulip",
+    "30px": "30px/White_Tulip.png",
+    "60px": "60px/White_Tulip.png"
+  },
+  {
+    "item": "minecraft:white_wool",
+    "30px": "30px/White_Wool.png",
+    "60px": "60px/White_Wool.png"
+  },
+  {
+    "item": "minecraft:wither_rose",
+    "30px": "30px/Wither_Rose.png",
+    "60px": "60px/Wither_Rose.png"
+  },
+  {
+    "item": "minecraft:wither_skeleton_skull",
+    "30px": "30px/Wither_Skeleton_Skull.png",
+    "60px": "60px/Wither_Skeleton_Skull.png"
+  },
+  {
+    "item": "minecraft:yellow_bed",
+    "30px": "30px/Yellow_Bed.png",
+    "60px": "60px/Yellow_Bed.png"
+  },
+  {
+    "item": "minecraft:yellow_candle",
+    "30px": "30px/Yellow_Candle.png",
+    "60px": "60px/Yellow_Candle.png"
+  },
+  {
+    "item": "minecraft:yellow_carpet",
+    "30px": "30px/Yellow_Carpet.png",
+    "60px": "60px/Yellow_Carpet.png"
+  },
+  {
+    "item": "minecraft:yellow_concrete",
+    "30px": "30px/Yellow_Concrete.png",
+    "60px": "60px/Yellow_Concrete.png"
+  },
+  {
+    "item": "minecraft:yellow_concrete_powder",
+    "30px": "30px/Yellow_Concrete_Powder.png",
+    "60px": "60px/Yellow_Concrete_Powder.png"
+  },
+  {
+    "item": "minecraft:yellow_glazed_terracotta",
+    "30px": "30px/Yellow_Glazed_Terracotta.png",
+    "60px": "60px/Yellow_Glazed_Terracotta.png"
+  },
+  {
+    "item": "minecraft:yellow_shulker_box",
+    "30px": "30px/Yellow_Shulker_Box.png",
+    "60px": "60px/Yellow_Shulker_Box.png"
+  },
+  {
+    "item": "minecraft:yellow_stained_glass",
+    "30px": "30px/Yellow_Stained_Glass.png",
+    "60px": "60px/Yellow_Stained_Glass.png"
+  },
+  {
+    "item": "minecraft:yellow_stained_glass_pane",
+    "30px": "30px/Yellow_Stained_Glass_Pane.png",
+    "60px": "60px/Yellow_Stained_Glass_Pane.png"
+  },
+  {
+    "item": "minecraft:yellow_terracotta",
+    "30px": "30px/Yellow_Terracotta.png",
+    "60px": "60px/Yellow_Terracotta.png"
+  },
+  {
+    "item": "minecraft:yellow_wool",
+    "30px": "30px/Yellow_Wool.png",
+    "60px": "60px/Yellow_Wool.png"
+  },
+  {
+    "item": "minecraft:zombie_head",
+    "30px": "30px/Zombie_Head.png",
+    "60px": "60px/Zombie_Head.png"
+  }
+]
